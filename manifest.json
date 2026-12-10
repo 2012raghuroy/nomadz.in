@@ -1,0 +1,17 @@
+{
+  "name": "Nomadz \u2014 Live Flights, Hotels, Rail, Bus & Worldwide Travel Platform",
+  "short_name": "Nomadz",
+  "description": "Worldwide live travel platform for Flights, Hotels, India IRCTC & Global Rail, Bus Live, Itinerary, Live Google Maps, and 160+ Currency Exchange. Powered by Raghu Roy (Founder & Owner), Created by Gemini AI.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

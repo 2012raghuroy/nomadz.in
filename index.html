@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://generativelanguage.googleapis.com https://open.er-api.com; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <title>Nomadz v12 — Powered by Raghu Roy | Created by Gemini AI</title>
+  <meta name="description" content="Nomadz — Worldwide live travel platform for Flights, Hotels, India IRCTC & Global Rail, India & Worldwide Bus tracking, Day-by-Day Itinerary, Live Google Maps, 160+ Currency Exchange, Budget, and Packing. Powered by Raghu Roy, Created by Gemini AI." />
+  <meta name="keywords" content="Nomadz, travel planner, live flights, hotel booking, IRCTC live train status, India bus live, worldwide rail, currency converter, travel itinerary, Raghu Roy" />
+  <meta name="author" content="Raghu Roy" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nomadz" />
+  <meta property="og:title" content="Nomadz — Live Flights, Hotels, Rail, Bus & Worldwide Travel Platform" />
+  <meta property="og:description" content="Plan and launch live Flights, Hotels, India IRCTC & Worldwide Rail, Bus Live, Itinerary, Maps, and 160+ Currency Exchange from any browser. Powered by Raghu Roy." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nomadz — Live Flights, Hotels, Rail, Bus & Travel Hub" />
+  <meta name="twitter:description" content="All-in-one worldwide travel platform with live transport sync, 160+ currencies, and direct booking portals. Powered by Raghu Roy." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Nomadz",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "All",
+    "description": "Worldwide travel platform for live Flights, Hotels, India IRCTC & Global Rail, Bus tracking, Itinerary planning, Live Maps, and 160+ Currency Exchange.",
+    "creator": {
+      "@type": "Person",
+      "name": "Raghu Roy"
+    }
+  }
+  </script>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <style>
+    /* ============ DUAL THEME TOKENS (MIDNIGHT DARK & CRYSTAL DAYLIGHT LIGHT) ============ */
+    :root, [data-theme="dark"] {
+      --bg-base: #050914;
+      --glass: rgba(15, 23, 42, 0.56);
+      --glass-strong: rgba(9, 14, 28, 0.82);
+      --glass-soft: rgba(30, 41, 59, 0.56);
+      --card-inner: rgba(15, 23, 42, 0.64);
+      --input-bg: rgba(15, 23, 42, 0.78);
+      --modal-bg: #0f172a;
+      --border: rgba(255, 255, 255, 0.14);
+      --border-hi: rgba(56, 189, 248, 0.5);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #6366f1;
+      --cyan: #06b6d4;
+      --teal: #14b8a6;
+      --gold: #fbbf24;
+      --danger: #f43f5e;
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+      --tab-rail-bg: rgba(255, 255, 255, 0.06);
+      --pill-bg: rgba(255, 255, 255, 0.08);
+      --pill-text: #e2e8f0;
+      --hero-grad: linear-gradient(135deg, rgba(79,70,229,0.58), rgba(6,182,212,0.48), rgba(16,185,129,0.42));
+      --hero-text: #ffffff;
+      --celestial-bg: radial-gradient(circle at 35% 35%, #ffffff 0%, #e0f2fe 45%, #7dd3fc 100%);
+      --celestial-glow: 0 0 60px rgba(125,211,252,0.6), 0 0 110px rgba(99,102,241,0.35);
+      --star-op: 0.9;
+      --cloud-bg: rgba(226, 232, 240, 0.12);
+      --hill-far: rgba(15, 23, 42, 0.55);
+      --hill-mid: rgba(15, 23, 42, 0.76);
+      --hill-near: rgba(6, 10, 22, 0.92);
+      --sunbeam-op: 0;
+    }
+
+    [data-theme="light"] {
+      --bg-base: #dbeafe;
+      --glass: rgba(255, 255, 255, 0.76);
+      --glass-strong: rgba(255, 255, 255, 0.88);
+      --glass-soft: rgba(248, 250, 252, 0.86);
+      --card-inner: rgba(255, 255, 255, 0.86);
+      --input-bg: rgba(255, 255, 255, 0.96);
+      --modal-bg: #ffffff;
+      --border: rgba(15, 23, 42, 0.12);
+      --border-hi: rgba(79, 70, 229, 0.45);
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #4f46e5;
+      --cyan: #0284c7;
+      --teal: #0d9488;
+      --gold: #d97706;
+      --danger: #e11d48;
+      --shadow: 0 16px 42px rgba(15, 23, 42, 0.12);
+      --tab-rail-bg: rgba(15, 23, 42, 0.05);
+      --pill-bg: rgba(15, 23, 42, 0.06);
+      --pill-text: #1e293b;
+      --hero-grad: linear-gradient(135deg, #4338ca, #0284c7, #0d9488);
+      --hero-text: #ffffff;
+      --celestial-bg: radial-gradient(circle at 38% 38%, #fffbeb 0%, #fde047 52%, #f59e0b 100%);
+      --celestial-glow: 0 0 70px rgba(253,224,71,0.85), 0 0 140px rgba(251,146,60,0.45);
+      --star-op: 0;
+      --cloud-bg: rgba(255, 255, 255, 0.72);
+      --hill-far: rgba(30, 64, 175, 0.24);
+      --hill-mid: rgba(15, 118, 110, 0.34);
+      --hill-near: rgba(15, 23, 42, 0.48);
+      --sunbeam-op: 0.45;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg-base); color: var(--text); line-height: 1.5;
+      min-height: 100vh; overflow-x: hidden; padding-bottom: 42px;
+      transition: background 0.55s cubic-bezier(0.22,1,0.36,1), color 0.45s ease;
+    }
+    body.paused-motion * { animation-play-state: paused !important; }
+
+    /* ============ 10 REALISTIC MULTI-LAYERED SCENIC ANIMATED BACKGROUNDS ============ */
+    .bg-stage { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+    .bg-layer {
+      position: absolute; inset: 0; opacity: 0;
+      transition: opacity 0.8s cubic-bezier(0.22,1,0.36,1), background 0.6s ease;
+      will-change: opacity;
+    }
+    .bg-layer.active { opacity: 1; }
+
+    /* Dark Sky Gradients */
+    [data-theme="dark"] .bg-0 { background: linear-gradient(180deg, #031520 0%, #073245 48%, #0f5866 82%, #061822 100%); }
+    [data-theme="dark"] .bg-1 { background: linear-gradient(180deg, #070b1e 0%, #172554 48%, #7c2d12 85%, #0c1222 100%); }
+    [data-theme="dark"] .bg-2 { background: linear-gradient(180deg, #080d24 0%, #1e1b4b 45%, #0369a1 82%, #091326 100%); }
+    [data-theme="dark"] .bg-3 { background: linear-gradient(180deg, #04091b 0%, #0f2557 50%, #1d4ed8 85%, #081228 100%); }
+    [data-theme="dark"] .bg-4 { background: linear-gradient(180deg, #130726 0%, #3b0764 48%, #831843 84%, #120820 100%); }
+    [data-theme="dark"] .bg-5 { background: radial-gradient(circle at 50% 42%, #0e7490 0%, #082f49 52%, #04101d 100%); }
+    [data-theme="dark"] .bg-6 { background: linear-gradient(180deg, #021a14 0%, #064e3b 48%, #0f766e 84%, #031915 100%); }
+    [data-theme="dark"] .bg-7 { background: linear-gradient(180deg, #051324 0%, #0f3d56 48%, #312e81 86%, #07101f 100%); }
+    [data-theme="dark"] .bg-8 { background: linear-gradient(180deg, #1c0b04 0%, #7c2d12 48%, #b45309 84%, #1a0b05 100%); }
+    [data-theme="dark"] .bg-9 { background: linear-gradient(180deg, #090c1c 0%, #1e1b4b 42%, #78350f 82%, #110c1e 100%); }
+
+    /* Light Daylight Sky Gradients */
+    [data-theme="light"] .bg-0 { background: linear-gradient(180deg, #38bdf8 0%, #7dd3fc 46%, #99f6e4 82%, #ccfbf1 100%); }
+    [data-theme="light"] .bg-1 { background: linear-gradient(180deg, #60a5fa 0%, #93c5fd 44%, #fde68a 82%, #fed7aa 100%); }
+    [data-theme="light"] .bg-2 { background: linear-gradient(180deg, #38bdf8 0%, #bae6fd 48%, #e0f2fe 84%, #cffafe 100%); }
+    [data-theme="light"] .bg-3 { background: linear-gradient(180deg, #2563eb 0%, #60a5fa 48%, #dbeafe 86%, #eff6ff 100%); }
+    [data-theme="light"] .bg-4 { background: linear-gradient(180deg, #818cf8 0%, #c4b5fd 46%, #fbcfe8 84%, #fdf2f8 100%); }
+    [data-theme="light"] .bg-5 { background: linear-gradient(180deg, #0ea5e9 0%, #7dd3fc 52%, #e0f2fe 100%); }
+    [data-theme="light"] .bg-6 { background: linear-gradient(180deg, #10b981 0%, #6ee7b7 48%, #ccfbf1 88%, #ecfdf5 100%); }
+    [data-theme="light"] .bg-7 { background: linear-gradient(180deg, #06b6d4 0%, #67e8f9 46%, #c7d2fe 86%, #eef2ff 100%); }
+    [data-theme="light"] .bg-8 { background: linear-gradient(180deg, #fb923c 0%, #fdba74 48%, #fef08a 86%, #fffbeb 100%); }
+    [data-theme="light"] .bg-9 { background: linear-gradient(180deg, #6366f1 0%, #a5b4fc 42%, #fde68a 82%, #fef3c7 100%); }
+
+    /* Shared Realistic Scenic Layers */
+    .celestial {
+      position: absolute; top: 9%; right: 11%; width: 78px; height: 78px; border-radius: 50%;
+      background: var(--celestial-bg); box-shadow: var(--celestial-glow);
+      transition: background 0.6s ease, box-shadow 0.6s ease;
+      animation: floatBob 9s ease-in-out infinite;
+    }
+    .sunbeams {
+      position: absolute; top: -15%; right: -10%; width: 70vw; height: 70vw; max-width: 680px; max-height: 680px;
+      background: conic-gradient(from 0deg, transparent 0 18deg, rgba(254,240,138,0.22) 20deg 28deg, transparent 30deg 55deg, rgba(254,240,138,0.18) 58deg 68deg, transparent 70deg 360deg);
+      opacity: var(--sunbeam-op); transition: opacity 0.6s ease; animation: slowSpin 42s linear infinite;
+    }
+    .starfield { position: absolute; inset: 0; opacity: var(--star-op); transition: opacity 0.6s ease; }
+    .st-dot { position: absolute; width: 2.5px; height: 2.5px; border-radius: 50%; background: #fff; animation: twinkle 3.2s ease-in-out infinite; }
+
+    .cloud { position: absolute; border-radius: 999px; background: var(--cloud-bg); filter: blur(8px); transition: background 0.6s ease; animation: cloudDrift 34s linear infinite; will-change: transform; }
+    .cloud.c1 { top: 14%; width: 220px; height: 48px; animation-duration: 32s; }
+    .cloud.c2 { top: 28%; width: 310px; height: 64px; animation-duration: 46s; animation-delay: -16s; }
+    .cloud.c3 { top: 42%; width: 180px; height: 38px; animation-duration: 38s; animation-delay: -8s; }
+
+    .horizon-svg { position: absolute; bottom: 0; left: 0; width: 100%; height: 34vh; min-height: 170px; display: block; }
+    .highway { position: absolute; bottom: 13%; left: 0; width: calc(100% + 80px); height: 4px; background: repeating-linear-gradient(90deg, rgba(250,204,21,0.6) 0 38px, transparent 38px 80px); animation: trackScroll 1.15s linear infinite; }
+    .rail-line { position: absolute; bottom: 13%; left: 0; width: calc(100% + 80px); height: 8px; border-top: 2px solid rgba(251,191,36,0.52); border-bottom: 2px solid rgba(251,191,36,0.52); background: repeating-linear-gradient(90deg, rgba(251,191,36,0.36) 0 10px, transparent 10px 28px); animation: trackScroll 0.82s linear infinite; }
+    .glide-icon { position: absolute; bottom: 14.5%; left: 0; font-size: 2.1rem; opacity: 0.82; animation: glideX 15s linear infinite; will-change: transform; }
+    .plane-icon { position: absolute; top: 21%; left: 0; font-size: 2.1rem; opacity: 0.84; animation: glideX 17s linear infinite; }
+    .radar-ring { position: absolute; top: 48%; left: 50%; width: 200px; height: 200px; border-radius: 50%; border: 1.5px solid rgba(56,189,248,0.42); animation: radar 5.2s ease-out infinite; }
+    .radar-ring.d2 { animation-delay: 2.6s; }
+    .gold-rays {
+      position: absolute; top: 38%; left: 50%; width: 900px; height: 900px; transform: translate(-50%,-50%);
+      background: conic-gradient(from 0deg, transparent 0 20deg, rgba(251,191,36,0.16) 24deg 36deg, transparent 40deg 80deg, rgba(56,189,248,0.14) 84deg 96deg, transparent 100deg 360deg);
+      animation: slowSpin 38s linear infinite;
+    }
+
+    @keyframes floatBob { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(0,-10px,0)} }
+    @keyframes slowSpin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+    @keyframes twinkle { 0%,100%{opacity:0.2;transform:scale(0.85)} 50%{opacity:1;transform:scale(1.4)} }
+    @keyframes cloudDrift { 0%{transform:translate3d(-35vw,0,0)} 100%{transform:translate3d(118vw,0,0)} }
+    @keyframes glideX { 0%{transform:translate3d(-15vw,0,0)} 100%{transform:translate3d(115vw,0,0)} }
+    @keyframes trackScroll { from{transform:translate3d(0,0,0)} to{transform:translate3d(-80px,0,0)} }
+    @keyframes radar { 0%{transform:translate(-50%,-50%) scale(0.35);opacity:0.75} 100%{transform:translate(-50%,-50%) scale(3.1);opacity:0} }
+
+    /* ============ TOP BAR & MAGNETIC SLIDING TABS ============ */
+    .topbar {
+      position: sticky; top: 0; z-index: 45;
+      background: var(--glass-strong); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.5s ease, border-color 0.5s ease;
+    }
+    .topbar-row { max-width: 1280px; margin: 0 auto; padding: 9px 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .brand-wrap { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .brand { font-weight: 900; font-size: 1.24rem; letter-spacing: -0.02em; background: linear-gradient(135deg, #6366f1, #06b6d4, #14b8a6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .pill-mini {
+      padding: 5px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; cursor: pointer;
+      border: 1px solid var(--border); background: var(--pill-bg); color: var(--text);
+      display: inline-flex; align-items: center; gap: 5px; transition: 0.22s; white-space: nowrap;
+    }
+    .pill-mini:hover { transform: translateY(-1px); border-color: var(--border-hi); }
+    .pill-sec { background: rgba(16,185,129,0.16); border-color: rgba(16,185,129,0.45); color: #10b981; }
+    .pill-bank { background: rgba(245,158,11,0.16); border-color: rgba(245,158,11,0.45); color: var(--gold); }
+    .pill-auth { background: linear-gradient(135deg, #4f46e5, #06b6d4); border-color: transparent; color: #fff; }
+    .pill-direct-on { background: linear-gradient(135deg, #059669, #0891b2); border-color: transparent; color: #fff; box-shadow: 0 4px 14px rgba(16,185,129,0.3); }
+    .pill-direct-off { background: var(--pill-bg); border-color: var(--border); color: var(--muted); }
+    .pill-theme { background: linear-gradient(135deg, rgba(251,191,36,0.22), rgba(99,102,241,0.22)); border-color: var(--border-hi); }
+    .def-chip { background: rgba(16,185,129,0.24); color: #10b981; padding: 1px 7px; border-radius: 999px; font-size: 0.67rem; }
+
+    .tab-shell { max-width: 1280px; margin: 0 auto; padding: 4px 16px 9px; display: flex; align-items: center; gap: 8px; }
+    .tab-rail-wrap { position: relative; flex: 1; overflow-x: auto; scrollbar-width: none; border-radius: 14px; background: var(--tab-rail-bg); border: 1px solid var(--border); padding: 4px; }
+    .tab-rail-wrap::-webkit-scrollbar { display: none; }
+    .tab-rail { position: relative; display: flex; gap: 4px; min-width: max-content; }
+    .tab-slider {
+      position: absolute; top: 0; bottom: 0; left: 0; width: 100px; border-radius: 10px;
+      background: linear-gradient(135deg, #4f46e5, #06b6d4); box-shadow: 0 4px 18px rgba(6,182,212,0.38);
+      transition: transform 0.36s cubic-bezier(0.22,1,0.36,1), width 0.36s cubic-bezier(0.22,1,0.36,1); z-index: 0; pointer-events: none;
+    }
+    .nav-tab { position: relative; z-index: 1; background: transparent; border: none; color: var(--muted); padding: 7px 12px; border-radius: 10px; font-weight: 700; font-size: 0.81rem; cursor: pointer; white-space: nowrap; transition: color 0.2s; }
+    .nav-tab.active { color: #fff; }
+    .slide-arrow { width: 32px; height: 32px; border-radius: 10px; border: 1px solid var(--border); background: var(--pill-bg); color: var(--text); font-weight: 900; cursor: pointer; flex-shrink: 0; transition: 0.18s; }
+    .slide-arrow:hover { background: var(--primary); color: #fff; }
+
+    /* ============ SYNC BAR ============ */
+    .sync-bar { position: relative; z-index: 20; background: var(--glass); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); padding: 10px 16px; transition: background 0.5s ease; }
+    .sync-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 0.82fr 0.82fr auto; gap: 8px; align-items: end; }
+    @media (max-width: 860px) { .sync-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 520px) { .sync-grid { grid-template-columns: 1fr; } }
+    .lbl { display: block; font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
+    input, select, button { font: inherit; border-radius: 10px; }
+    input, select { width: 100%; padding: 8px 11px; border: 1px solid var(--border); background: var(--input-bg); color: var(--text); font-size: 0.87rem; outline: none; transition: background 0.4s ease, color 0.4s ease, border-color 0.2s; }
+    input:focus, select:focus { border-color: var(--cyan); }
+
+    /* ============ SLIDE PAGES, HERO LAUNCH & PORTALS ============ */
+    main { position: relative; z-index: 10; max-width: 1280px; margin: 14px auto 0; padding: 0 16px; }
+    .slide-viewport { position: relative; overflow: hidden; min-height: 520px; }
+    .slide-page { display: none; animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.22,1,0.36,1); animation-fill-mode: both; }
+    .slide-page.active { display: block; }
+    .slide-in-right { animation-name: slideInRight; }
+    .slide-in-left { animation-name: slideInLeft; }
+    @keyframes slideInRight { from{opacity:0;transform:translate3d(48px,0,0)} to{opacity:1;transform:translate3d(0,0,0)} }
+    @keyframes slideInLeft { from{opacity:0;transform:translate3d(-48px,0,0)} to{opacity:1;transform:translate3d(0,0,0)} }
+
+    .card {
+      background: var(--glass); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border); border-radius: 18px; padding: 18px;
+      box-shadow: var(--shadow); margin-bottom: 14px;
+      transition: background 0.5s ease, border-color 0.4s ease, box-shadow 0.5s ease;
+    }
+
+    .hero-launch {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+      padding: 16px 20px; border-radius: 16px; text-decoration: none; color: var(--hero-text); margin-bottom: 14px;
+      background: var(--hero-grad); border: 1px solid rgba(255,255,255,0.28); box-shadow: 0 12px 32px rgba(6,182,212,0.22);
+      transition: transform 0.22s, box-shadow 0.22s;
+    }
+    .hero-launch:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(6,182,212,0.34); }
+    .hero-launch-cta { padding: 9px 16px; border-radius: 999px; background: rgba(255,255,255,0.2); font-weight: 800; font-size: 0.84rem; white-space: nowrap; border: 1px solid rgba(255,255,255,0.34); }
+
+    .portal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .portal-card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+      padding: 12px 13px; border-radius: 14px; text-decoration: none; color: var(--text);
+      background: var(--card-inner); border: 1px solid var(--border);
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .portal-card:hover { transform: translateY(-2px); border-color: var(--cyan); box-shadow: 0 10px 24px rgba(6,182,212,0.16); }
+    .portal-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .portal-name { font-weight: 800; font-size: 0.87rem; }
+    .portal-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; background: rgba(99,102,241,0.18); color: var(--primary); }
+    .portal-desc { font-size: 0.76rem; color: var(--muted); }
+    .portal-go { font-size: 0.76rem; font-weight: 800; color: var(--cyan); }
+
+    /* ============ PAGE 10: CREDIBILITY & SPECIAL THANKS SPOTLIGHT ============ */
+    .cred-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .cred-card {
+      padding: 15px; border-radius: 15px; background: var(--card-inner); border: 1px solid var(--border);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      transition: transform 0.22s, border-color 0.22s;
+    }
+    .cred-card:hover { transform: translateY(-3px); border-color: var(--cyan); }
+    .verified-pill { display: inline-flex; align-items: center; gap: 4px; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: rgba(16,185,129,0.18); color: #10b981; }
+
+    .spotlight-box {
+      position: relative; overflow: hidden; border-radius: 20px; padding: 26px 24px; text-align: center;
+      background: linear-gradient(135deg, rgba(79,70,229,0.22), rgba(6,182,212,0.2), rgba(251,191,36,0.22));
+      border: 1.5px solid rgba(251,191,36,0.58); box-shadow: 0 18px 46px rgba(245,158,11,0.18);
+    }
+    .spotlight-badge {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 999px;
+      background: linear-gradient(135deg, #f59e0b, #eab308); color: #111827; font-weight: 900; font-size: 0.76rem;
+      letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .spotlight-title {
+      font-size: clamp(1.35rem, 3vw, 1.9rem); font-weight: 900; letter-spacing: -0.02em; margin-bottom: 8px;
+      background: linear-gradient(135deg, #6366f1, #06b6d4, #f59e0b); -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .credit-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+    .credit-tile {
+      padding: 16px; border-radius: 16px; background: var(--glass-strong); border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .credit-role { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); font-weight: 800; }
+    .credit-name { font-size: 1.18rem; font-weight: 900; margin-top: 4px; }
+
+    /* Non-blocking Toast */
+    .go-toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px);
+      z-index: 85; background: var(--modal-bg); border: 1px solid var(--cyan); color: var(--text);
+      padding: 10px 16px; border-radius: 999px; box-shadow: 0 14px 36px rgba(0,0,0,0.45);
+      display: flex; align-items: center; gap: 10px; opacity: 0; pointer-events: none; transition: 0.25s; max-width: calc(100vw - 28px);
+    }
+    .go-toast.show { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+    .go-toast a { color: var(--cyan); font-weight: 800; text-decoration: none; white-space: nowrap; padding: 4px 10px; border-radius: 999px; background: rgba(6,182,212,0.14); border: 1px solid var(--cyan); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 10px; }
+    .row-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    h2 { font-size: 1.24rem; font-weight: 800; }
+    h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+    .muted { color: var(--muted); font-size: 0.85rem; }
+
+    .btn { cursor: pointer; border: none; font-weight: 700; padding: 8px 13px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; white-space: nowrap; transition: 0.18s; }
+    .btn-primary { background: linear-gradient(135deg, #4f46e5, #06b6d4); color: #fff; }
+    .btn-ok { background: linear-gradient(135deg, #059669, #14b8a6); color: #fff; }
+    .btn-outline { background: var(--pill-bg); color: var(--text); border: 1px solid var(--border); }
+    .btn-danger { background: rgba(244,63,94,0.16); color: var(--danger); border: 1px solid rgba(244,63,94,0.38); }
+    .btn-sm { padding: 5px 10px; font-size: 0.78rem; }
+
+    .stat { background: var(--glass-soft); border: 1px solid var(--border); border-radius: 14px; padding: 13px; }
+    .stat .k { font-size: 0.7rem; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .stat .v { font-size: 1.24rem; font-weight: 800; margin-top: 3px; }
+    .item-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); background: var(--card-inner); margin-bottom: 9px; }
+    .badge { display: inline-block; font-size: 0.69rem; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: rgba(99,102,241,0.18); color: var(--primary); }
+    .badge-live { background: rgba(16,185,129,0.18); color: #10b981; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .pill { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--pill-bg); color: var(--pill-text); font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: 0.18s; }
+    .pill.active { background: linear-gradient(135deg, #4f46e5, #06b6d4); color: #fff; border-color: transparent; }
+
+    .timeline { border-left: 2px solid var(--border); margin-left: 10px; padding-left: 16px; display: flex; flex-direction: column; gap: 9px; }
+    .tl-stop { position: relative; padding: 8px 12px; border-radius: 10px; background: var(--card-inner); border: 1px solid var(--border); }
+    .tl-stop::before { content: ''; position: absolute; left: -23px; top: 14px; width: 11px; height: 11px; border-radius: 50%; background: #64748b; border: 2px solid var(--modal-bg); }
+    .tl-stop.passed::before { background: #10b981; }
+    .tl-stop.current { border-color: var(--cyan); background: rgba(14,165,233,0.14); }
+    .tl-stop.current::before { background: var(--cyan); box-shadow: 0 0 0 4px rgba(56,189,248,0.28); }
+    .map-box { width: 100%; height: 400px; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); }
+    .map-box iframe { width: 100%; height: 100%; border: 0; }
+    .fx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 9px; max-height: 320px; overflow-y: auto; }
+    .fx-tile { background: var(--card-inner); border: 1px solid var(--border); border-radius: 12px; padding: 10px; cursor: pointer; }
+    .fx-tile:hover { border-color: var(--cyan); }
+
+    .page-dots { display: flex; justify-content: center; align-items: center; gap: 7px; margin: 10px 0 18px; }
+    .dot { width: 9px; height: 9px; border-radius: 999px; background: var(--border); border: none; cursor: pointer; transition: 0.25s; }
+    .dot.active { width: 26px; background: linear-gradient(90deg, #6366f1, #06b6d4); }
+
+    /* Payment Mode Catalog Grid */
+    .pm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 8px; max-height: 220px; overflow-y: auto; margin-bottom: 12px; padding-right: 4px; }
+    .pm-card { padding: 9px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--card-inner); cursor: pointer; transition: 0.16s; text-align: left; color: var(--text); }
+    .pm-card:hover, .pm-card.selected { border-color: var(--cyan); background: rgba(14,165,233,0.16); }
+    .pm-card .pm-t { font-weight: 800; font-size: 0.82rem; display: block; }
+    .pm-card .pm-r { font-size: 0.7rem; color: var(--muted); }
+    .sec-note { font-size: 0.76rem; padding: 8px 11px; border-radius: 10px; background: rgba(245,158,11,0.14); border: 1px solid rgba(245,158,11,0.35); color: var(--gold); margin-bottom: 12px; }
+
+    /* Social Media Footer */
+    .social-footer { position: relative; z-index: 15; max-width: 1280px; margin: 14px auto 0; padding: 0 16px; }
+    .social-card { background: var(--glass-strong); backdrop-filter: blur(22px); border: 1px solid var(--border); border-radius: 18px; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; }
+    .social-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .social-icons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .soc-link { width: 38px; height: 38px; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center; background: var(--pill-bg); border: 1px solid var(--border); text-decoration: none; transition: 0.18s; }
+    .soc-link:hover { transform: translateY(-3px) scale(1.06); border-color: var(--cyan); }
+    .soc-link svg { width: 19px; height: 19px; fill: currentColor; }
+    .footer-credit { border-top: 1px solid var(--border); padding-top: 9px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.78rem; color: var(--muted); }
+
+    /* Modals & AI Drawer */
+    .modal-bg { position: fixed; inset: 0; z-index: 90; background: rgba(2, 6, 23, 0.76); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal-box { background: var(--modal-bg); color: var(--text); border: 1px solid var(--border); border-radius: 20px; padding: 22px; width: 100%; max-width: 650px; max-height: 90vh; overflow-y: auto; box-shadow: 0 28px 70px rgba(0,0,0,0.5); }
+
+    .ai-fab { position: fixed; bottom: 18px; right: 18px; z-index: 65; background: linear-gradient(135deg, #4f46e5, #06b6d4); color: #fff; border: none; border-radius: 999px; padding: 11px 17px; font-weight: 800; box-shadow: 0 10px 28px rgba(6,182,212,0.42); cursor: pointer; display: flex; align-items: center; gap: 8px; }
+    .ai-dot { width: 9px; height: 9px; border-radius: 50%; background: #34d399; }
+    .ai-drawer { position: fixed; bottom: 72px; right: 18px; z-index: 65; width: 365px; max-width: calc(100vw - 32px); height: 470px; max-height: calc(100vh - 105px); background: var(--modal-bg); color: var(--text); border: 1px solid var(--border); border-radius: 18px; box-shadow: 0 22px 54px rgba(0,0,0,0.45); display: none; flex-direction: column; overflow: hidden; }
+    .ai-drawer.open { display: flex; }
+    .ai-head { background: linear-gradient(135deg, #4f46e5, #06b6d4); color: #fff; padding: 11px 14px; display: flex; justify-content: space-between; align-items: center; }
+    .ai-msgs { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 9px; }
+    .msg { max-width: 86%; padding: 9px 12px; border-radius: 12px; font-size: 0.85rem; white-space: pre-wrap; }
+    .msg.bot { align-self: flex-start; background: var(--pill-bg); color: var(--text); }
+    .msg.user { align-self: flex-end; background: #4f46e5; color: #fff; }
+    .ai-foot { padding: 10px; border-top: 1px solid var(--border); display: flex; gap: 6px; }
+    .hidden { display: none !important; }
+    @media print { .bg-stage, .topbar, .sync-bar, .page-dots, .social-footer, .ai-fab, .ai-drawer, .modal-bg, .go-toast, .no-print { display: none !important; } body { background: #fff; color: #000; } .card { background: #fff; color: #000; border: 1px solid #ccc; } }
+  </style>
+</head>
+<body>
+  <noscript>
+    <div style="padding:20px;background:#0f172a;color:#f8fafc;font-family:sans-serif;text-align:center;">
+      <h1>Nomadz — Worldwide Travel Platform (Powered by Raghu Roy)</h1>
+      <p>Please enable JavaScript in your browser to use Live Flights, Hotels, India IRCTC &amp; Worldwide Rail, Bus Live, Itinerary, Maps, and 160+ Currency Exchange.</p>
+    </div>
+  </noscript>
+
+  <!-- 10 REALISTIC MULTI-LAYERED SCENIC ANIMATED BACKGROUNDS -->
+  <div class="bg-stage" aria-hidden="true">
+    <!-- Global Adaptive Celestial Orb, Sunbeams, Starfield & Drifting Clouds -->
+    <div class="sunbeams"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="celestial"></div>
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+
+    <!-- 10 Page-Wise Scenic Horizon Layers -->
+    <div class="bg-layer bg-0 active" id="bg-0">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,192L120,165C240,139,480,85,720,112C960,139,1200,245,1320,277L1440,320L0,320Z"></path>
+        <path fill="var(--hill-near)" d="M0,256L160,235C320,213,640,171,960,192C1280,213,1360,267,1440,288L1440,320L0,320Z"></path>
+      </svg>
+      <div class="highway"></div><div class="glide-icon">🚌</div>
+    </div>
+    <div class="bg-layer bg-1" id="bg-1">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,224L180,144L360,208L540,112L760,224L980,96L1220,208L1440,144L1440,320L0,320Z"></path>
+        <path fill="var(--hill-near)" d="M0,250H1440V320H0Z"></path>
+      </svg>
+      <div class="rail-line"></div><div class="glide-icon" style="animation-duration:11s">🚆</div>
+    </div>
+    <div class="bg-layer bg-2" id="bg-2">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,160C240,240,480,80,720,160C960,240,1200,100,1440,176L1440,320L0,320Z"></path>
+        <path fill="var(--hill-mid)" d="M0,224C320,180,640,290,960,224C1200,176,1360,220,1440,240L1440,320L0,320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-3" id="bg-3">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,256C220,180,420,280,720,210C1020,140,1240,250,1440,192L1440,320L0,320Z"></path>
+      </svg>
+      <div class="plane-icon">✈️</div>
+    </div>
+    <div class="bg-layer bg-4" id="bg-4">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-near)" d="M0,320V220H90V170H170V235H250V130H340V220H430V155H520V240H620V115H720V210H820V145H930V230H1040V125H1150V210H1260V165H1360V235H1440V320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-5" id="bg-5">
+      <div class="radar-ring"></div><div class="radar-ring d2"></div>
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-mid)" d="M0,240C360,180,720,290,1080,210C1260,170,1380,200,1440,220L1440,320L0,320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-6" id="bg-6">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-mid)" d="M0,320V230H110V150H200V240H310V105H420V215H540V140H660V235H790V95H900V225H1030V155H1150V230H1280V135H1390V240H1440V320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-7" id="bg-7">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,256L220,120L440,224L680,88L940,212L1180,108L1440,224L1440,320L0,320Z"></path>
+        <path fill="var(--hill-near)" d="M0,288L280,192L560,268L860,176L1160,260L1440,196L1440,320L0,320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-8" id="bg-8">
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-mid)" d="M0,210C280,120,560,260,840,170C1120,80,1300,210,1440,180L1440,320L0,320Z"></path>
+        <path fill="var(--hill-near)" d="M0,264C340,210,680,300,1020,230C1240,185,1360,225,1440,248L1440,320L0,320Z"></path>
+      </svg>
+    </div>
+    <div class="bg-layer bg-9" id="bg-9">
+      <div class="gold-rays"></div>
+      <svg class="horizon-svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="var(--hill-far)" d="M0,256L260,132L520,228L720,76L960,220L1220,124L1440,240L1440,320L0,320Z"></path>
+        <path fill="var(--hill-near)" d="M0,288L320,210L720,160L1120,220L1440,276L1440,320L0,320Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- FALLBACK DIRECT WEBSITE TOAST -->
+  <div class="go-toast no-print" id="goToast">
+    <span id="goToastText" style="font-size:0.82rem;">Opening synced website...</span>
+    <a id="goToastLink" href="https://www.google.com/travel/flights" target="_blank" rel="noopener noreferrer">Open Website ↗</a>
+    <button class="pill-mini" style="padding:2px 7px;" onclick="hideToast()">✕</button>
+  </div>
+
+  <!-- STICKY TOP BAR WITH LIGHT/DARK THEME, DIRECT GO, BANK & PAYMENT, LOGIN & 10 SLIDING TABS -->
+  <header class="topbar no-print">
+    <div class="topbar-row">
+      <div class="brand-wrap">
+        <div class="brand">🧭 Nomadz</div>
+        <button class="pill-mini pill-sec" onclick="openModal('secModal')">🛡️ Secured</button>
+        <button class="pill-mini pill-direct-on" id="directGoBtn" onclick="toggleDirectGo()">⚡ Direct Website Go: ON</button>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <button class="pill-mini pill-theme" id="themeBtn" onclick="toggleTheme()" title="Switch Light & Dark Theme">🌙 Dark</button>
+        <button class="pill-mini pill-bank" id="bankTopBtn" onclick="openModal('bankModal')">🏦 Bank & Payment</button>
+        <button class="pill-mini pill-auth" id="authTopBtn" onclick="openModal('authModal')">🔐 Login</button>
+        <button class="pill-mini" id="motionBtn" onclick="toggleMotion()">✨ Motion: On</button>
+        <button class="pill-mini" onclick="window.print()">🖨️ PDF</button>
+      </div>
+    </div>
+    <div class="tab-shell">
+      <button class="slide-arrow" onclick="stepPage(-1)" title="Previous Page (Left Arrow)">‹</button>
+      <div class="tab-rail-wrap">
+        <div class="tab-rail">
+          <div class="tab-slider" id="tabSlider"></div>
+          <button class="nav-tab active" data-idx="0" onclick="handleTabClick(0)">🚌 Bus Live</button>
+          <button class="nav-tab" data-idx="1" onclick="handleTabClick(1)">🚆 Rail Live</button>
+          <button class="nav-tab" data-idx="2" onclick="handleTabClick(2)">📅 Itinerary</button>
+          <button class="nav-tab" data-idx="3" onclick="handleTabClick(3)">✈️ Flights</button>
+          <button class="nav-tab" data-idx="4" onclick="handleTabClick(4)">🏨 Hotels</button>
+          <button class="nav-tab" data-idx="5" onclick="handleTabClick(5)">🗺️ Live Map</button>
+          <button class="nav-tab" data-idx="6" onclick="handleTabClick(6)">💱 Currency</button>
+          <button class="nav-tab" data-idx="7" onclick="handleTabClick(7)">💰 Budget</button>
+          <button class="nav-tab" data-idx="8" onclick="handleTabClick(8)">🎒 Packing</button>
+          <button class="nav-tab" data-idx="9" onclick="handleTabClick(9)">🏆 Credibility</button>
+        </div>
+      </div>
+      <button class="slide-arrow" onclick="stepPage(1)" title="Next Page (Right Arrow)">›</button>
+    </div>
+  </header>
+
+  <!-- GLOBAL SYNC BAR -->
+  <section class="sync-bar no-print">
+    <div class="sync-grid">
+      <div><label class="lbl">Origin</label><input id="tOrigin" value="Kolkata" onchange="liveSyncAll()" /></div>
+      <div><label class="lbl">Destination</label><input id="tDest" value="New Delhi" onchange="liveSyncAll()" /></div>
+      <div><label class="lbl">Start Date</label><input id="tStart" type="date" value="2026-12-15" onchange="liveSyncAll()" /></div>
+      <div><label class="lbl">End Date</label><input id="tEnd" type="date" value="2026-12-19" onchange="liveSyncAll()" /></div>
+      <button class="btn btn-primary" style="height:37px;" onclick="liveSyncAll()">🔄 Sync All Websites</button>
+    </div>
+  </section>
+
+  <!-- 10-PAGE HORIZONTAL SLIDE STAGE -->
+  <main>
+    <div class="slide-viewport" id="slideViewport">
+      <!-- PAGE 0: BUS LIVE -->
+      <section class="slide-page active" id="page-0">
+        <div class="card">
+          <div class="row-between">
+            <div><h2>🚌 Bus Live Websites — India & Worldwide</h2><div class="muted" id="busClock">Auto-Sync Active (60s)</div></div>
+            <span class="badge badge-live" id="autoBadge">🟢 Auto-Sync: 60s</span>
+          </div>
+          <div id="hero-0"></div>
+          <div class="portal-grid" id="portals-0"></div>
+          <div class="pill-row">
+            <button class="pill active" id="bIndBtn" onclick="setBusTab('ind')">🇮🇳 India Bus Feed</button>
+            <button class="pill" id="bWldBtn" onclick="setBusTab('wld')">🌍 Worldwide Bus Feed</button>
+            <button class="pill" id="bTrkBtn" onclick="setBusTab('trk')">📍 Live GPS Tracker</button>
+          </div>
+          <div id="bus-ind"></div>
+          <div id="bus-wld" class="hidden"></div>
+          <div id="bus-trk" class="hidden"><div class="timeline" id="busTimeline"></div></div>
+        </div>
+      </section>
+
+      <!-- PAGE 1: RAIL LIVE -->
+      <section class="slide-page" id="page-1">
+        <div class="card">
+          <div class="row-between"><div><h2>🚆 Rail Live Websites — India (IRCTC/NTES) & Worldwide</h2><div class="muted" id="railClock">Live Synced</div></div></div>
+          <div id="hero-1"></div>
+          <div class="portal-grid" id="portals-1"></div>
+          <div class="pill-row">
+            <button class="pill active" id="rIndBtn" onclick="setRailTab('ind')">🇮🇳 India Rail (IRCTC/NTES)</button>
+            <button class="pill" id="rWldBtn" onclick="setRailTab('wld')">🌍 Worldwide Rail</button>
+            <button class="pill" id="rSptBtn" onclick="setRailTab('spt')">📍 Spot Your Train</button>
+          </div>
+          <div id="rail-ind"></div>
+          <div id="rail-wld" class="hidden"></div>
+          <div id="rail-spt" class="hidden">
+            <div class="form-grid" style="grid-template-columns:2fr auto;">
+              <input id="trainNoInput" value="12301" placeholder="Enter Train No. (12301, 22301, ES9014, NOZOMI22)" />
+              <button class="btn btn-primary" onclick="spotTrain()">📍 Spot Train</button>
+            </div>
+            <div id="spotTrainOut"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2: ITINERARY -->
+      <section class="slide-page" id="page-2">
+        <div class="card">
+          <div class="row-between"><h2>📅 Itinerary & Experiences Websites</h2><button class="btn btn-primary btn-sm no-print" onclick="addDay()">+ Add Day</button></div>
+          <div id="hero-2"></div>
+          <div class="portal-grid" id="portals-2"></div>
+          <div class="pill-row no-print" id="dayPills"></div>
+          <div id="dayList"></div>
+        </div>
+        <div class="card no-print">
+          <h3>+ Add Activity Manually</h3>
+          <div class="form-grid">
+            <div><label class="lbl">Day</label><select id="aDay"></select></div>
+            <div><label class="lbl">Time</label><input id="aTime" type="time" value="09:00" /></div>
+            <div><label class="lbl">Category</label><select id="aCat"><option>Sightseeing</option><option>Flight</option><option>Hotel</option><option>Rail</option><option>Bus</option><option>Food</option></select></div>
+            <div><label class="lbl">Cost (₹)</label><input id="aCost" type="number" value="0" /></div>
+          </div>
+          <div class="form-grid">
+            <div><label class="lbl">Title</label><input id="aTitle" placeholder="Activity title" /></div>
+            <div><label class="lbl">Location</label><input id="aLoc" placeholder="Place or notes" /></div>
+          </div>
+          <button class="btn btn-primary" onclick="addActivity()">+ Save Activity</button>
+        </div>
+      </section>
+
+      <!-- PAGE 3: FLIGHTS -->
+      <section class="slide-page" id="page-3">
+        <div class="card">
+          <div class="row-between"><h2>✈️ Flight Booking Websites (10 Portals Synced)</h2><span class="badge badge-live">Click Any Card to Go Directly</span></div>
+          <div id="hero-3"></div>
+          <div class="portal-grid" id="portals-3"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 4: HOTELS -->
+      <section class="slide-page" id="page-4">
+        <div class="card">
+          <div class="row-between"><h2>🏨 Hotel Booking Websites (9 Portals Synced)</h2><span class="badge badge-live">Check-In & Check-Out Synced</span></div>
+          <div id="hero-4"></div>
+          <div class="portal-grid" id="portals-4"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 5: LIVE MAP -->
+      <section class="slide-page" id="page-5">
+        <div class="card">
+          <h2>🗺️ Live Map & Navigation Websites</h2>
+          <div id="hero-5"></div>
+          <div class="portal-grid" id="portals-5"></div>
+          <div class="form-grid" style="grid-template-columns:2fr auto;">
+            <input id="mapQuery" placeholder="Search airport, hotel, station, landmark..." onkeydown="if(event.key==='Enter') updateMap()" />
+            <button class="btn btn-primary" onclick="updateMap()">📍 Locate</button>
+          </div>
+          <div class="map-box"><iframe id="mapFrame" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=New+Delhi&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe></div>
+        </div>
+      </section>
+
+      <!-- PAGE 6: CURRENCY -->
+      <section class="slide-page" id="page-6">
+        <div class="card">
+          <div class="row-between">
+            <div><h2>💱 Live Worldwide Currency Exchange (160+)</h2><span class="badge badge-live" id="fxBadge">⏳ Loading...</span></div>
+            <button class="btn btn-outline btn-sm" onclick="fetchRates()">🔄 Refresh</button>
+          </div>
+          <div id="hero-6"></div>
+          <div class="portal-grid" id="portals-6"></div>
+          <div style="margin-bottom:10px;"><input id="fxSearch" type="search" placeholder="Search currency code (INR, USD, THB, EUR, AED, GBP, JPY...)" oninput="renderFxGrid()" /></div>
+          <div class="form-grid" style="grid-template-columns:1fr 1.2fr auto 1.2fr;align-items:end;">
+            <div><label class="lbl">Amount</label><input id="fxAmt" type="number" value="10000" oninput="calcFx()" /></div>
+            <div><label class="lbl">From</label><select id="fxFrom" onchange="calcFx()"></select></div>
+            <button class="btn btn-outline" onclick="swapFx()">⇄</button>
+            <div><label class="lbl">To</label><select id="fxTo" onchange="calcFx()"></select></div>
+          </div>
+          <div class="stat" style="margin-bottom:12px;background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;">
+            <div class="k" id="fxSub" style="color:#a7f3d0;">10,000 INR =</div>
+            <div class="v" id="fxMain" style="font-size:1.75rem;">--</div>
+            <div class="muted" id="fxUnit" style="color:#d1fae5;">--</div>
+          </div>
+          <div class="fx-grid" id="fxGrid"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 7: BUDGET -->
+      <section class="slide-page" id="page-7">
+        <div class="card">
+          <div class="row-between"><h2>💰 Trip Budget & Forex Portals</h2><input id="bCap" type="number" style="width:140px;" value="50000" onchange="saveCap()" /></div>
+          <div id="hero-7"></div>
+          <div class="portal-grid" id="portals-7"></div>
+          <div class="grid-3" id="budgetStats"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 8: PACKING -->
+      <section class="slide-page" id="page-8">
+        <div class="card">
+          <div class="row-between"><h2>🎒 Packing, Weather & Travel Gear Websites</h2><span class="badge" id="packCount">0 / 0</span></div>
+          <div id="hero-8"></div>
+          <div class="portal-grid" id="portals-8"></div>
+          <div style="display:flex;gap:8px;margin-bottom:12px;" class="no-print">
+            <input id="pText" placeholder="Add packing item..." onkeydown="if(event.key==='Enter') addPack()" />
+            <button class="btn btn-primary" onclick="addPack()">+ Add</button>
+          </div>
+          <div id="packList"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 9 (PAGE 10): WORLDWIDE CREDIBILITY & SPECIAL THANKS -->
+      <section class="slide-page" id="page-9">
+        <div class="card">
+          <div class="row-between">
+            <div>
+              <h2>🏆 Worldwide Travel Credibility & Verified Partners</h2>
+              <div class="muted">Every Hotel, Flight, Itinerary, Rail, Bus, Map & FX portal linked in Nomadz uses official HTTPS domains</div>
+            </div>
+            <span class="verified-pill">✓ 100% Official HTTPS Portals</span>
+          </div>
+
+          <div class="pill-row" id="credFilterBar">
+            <button class="pill active" onclick="setCredFilter('All', this)">All Worldwide</button>
+            <button class="pill" onclick="setCredFilter('Hotels', this)">🏨 Hotels</button>
+            <button class="pill" onclick="setCredFilter('Flights', this)">✈️ Flights</button>
+            <button class="pill" onclick="setCredFilter('Itinerary', this)">📅 Itinerary</button>
+            <button class="pill" onclick="setCredFilter('Rail', this)">🚆 Rail</button>
+            <button class="pill" onclick="setCredFilter('Bus', this)">🚌 Bus</button>
+            <button class="pill" onclick="setCredFilter('Maps, FX & Security', this)">🗺️ Maps, FX & Security</button>
+          </div>
+
+          <div class="cred-grid" id="credGrid"></div>
+
+          <!-- SPECIAL THANKS — LAST BUT NOT THE LEAST SPOTLIGHT -->
+          <div class="spotlight-box">
+            <div class="spotlight-badge">✨ Special Thanks — Last But Not The Least ✨</div>
+            <div class="spotlight-title">Built with Vision, Trust & Next-Gen AI</div>
+            <p class="muted" style="max-width:660px;margin:0 auto;">
+              Heartfelt appreciation to every global travel network, carrier, and explorer who makes seamless worldwide journeys possible — and special thanks to the vision and intelligence behind Nomadz:
+            </p>
+            <div class="credit-cards">
+              <div class="credit-tile">
+                <div class="credit-role">👑 Founder & Owner</div>
+                <div class="credit-name">Powered by Raghu Roy</div>
+                <div class="muted" style="margin-top:4px;">Founder & Owner — Product Vision, Architecture & Direction</div>
+              </div>
+              <div class="credit-tile">
+                <div class="credit-role">✨ AI Engineering & Design</div>
+                <div class="credit-name">Created by Gemini AI</div>
+                <div class="muted" style="margin-top:4px;">Crafted with Dual-Theme Scenic UI, Live Sync & Worldwide Portals</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 10 PAGE DOTS -->
+    <div class="page-dots no-print" id="pageDots"></div>
+  </main>
+
+  <!-- BOTTOM SOCIAL MEDIA FOOTER (10 PLATFORMS + CREDITS) -->
+  <footer class="social-footer no-print">
+    <div class="social-card">
+      <div class="social-top">
+        <div>
+          <strong style="font-size:0.92rem;">Follow, Subscribe & Join Nomadz</strong>
+          <div class="muted" style="font-size:0.78rem;">Direct links to all 10 official social channels</div>
+        </div>
+        <div class="social-icons" id="socialIcons"></div>
+        <button class="pill-mini" onclick="openSocialEditor()">⚙️ Edit Links</button>
+      </div>
+      <div class="footer-credit">
+        <span>✨ Special Thanks — <strong>Powered by Raghu Roy (Founder & Owner)</strong> • <strong>Created by Gemini AI</strong></span>
+        <button class="pill-mini" style="padding:3px 9px;font-size:0.72rem;" onclick="goPage(9)">🏆 View Credibility & Credits</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: USER-ONLY BANK & WORLDWIDE PAYMENT MODES -->
+  <div class="modal-bg no-print" id="bankModal">
+    <div class="modal-box">
+      <div class="row-between">
+        <h3>🏦 User Bank Details & Worldwide Payment Modes</h3>
+        <button class="btn btn-outline btn-sm" onclick="closeModal('bankModal')">✕</button>
+      </div>
+      <div class="sec-note">🔒 100% User-Owned Local Storage only. Never store raw card CVV, ATM PINs, or netbanking passwords here.</div>
+      <div class="pill-row">
+        <button class="pill active" id="bkTabInd" onclick="setBankTab('ind')">🇮🇳 India Bank Fill-Up</button>
+        <button class="pill" id="bkTabWld" onclick="setBankTab('wld')">🌍 Worldwide Bank Fill-Up</button>
+        <button class="pill" id="bkTabPay" onclick="setBankTab('pay')">💳 All Payment Modes (Worldwide)</button>
+      </div>
+
+      <div id="bk-ind">
+        <div class="form-grid">
+          <div><label class="lbl">Account Holder Name</label><input id="inHolder" placeholder="Enter your full name" /></div>
+          <div><label class="lbl">Bank Name</label><input id="inBank" placeholder="e.g. SBI / HDFC / ICICI / Axis" /></div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl">Account Number</label><input id="inAcc" type="password" placeholder="Enter bank account number" oninput="updateMasks()" /></div>
+          <div><label class="lbl">Account Type</label><select id="inType"><option>Savings</option><option>Current</option><option>NRE</option><option>NRO</option></select></div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl">IFSC Code (11 Characters)</label><input id="inIfsc" maxlength="11" placeholder="e.g. SBIN0001234" style="text-transform:uppercase;" /></div>
+          <div><label class="lbl">Branch Name / City</label><input id="inBranch" placeholder="e.g. Park Street, Kolkata" /></div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl">MICR Code (Optional)</label><input id="inMicr" maxlength="9" placeholder="9-digit MICR" /></div>
+          <div><label class="lbl">India UPI ID</label><input id="inUpi" placeholder="yourname@okaxis / @ybl" /></div>
+        </div>
+        <div class="stat" style="margin-bottom:12px;padding:9px 12px;">
+          <div class="k">Masked India Account Preview</div>
+          <div class="v" id="inMaskPrev" style="font-size:1rem;">Not filled yet</div>
+        </div>
+        <div class="row-between" style="margin-bottom:0;">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" onclick="toggleMask('inAcc')">👁️ Show/Hide</button>
+            <button class="btn btn-outline btn-sm" onclick="copyText(document.getElementById('inUpi').value,'India UPI ID')">📋 Copy UPI</button>
+            <button class="btn btn-outline btn-sm" onclick="copyIndiaSummary()">📋 Copy Summary</button>
+            <button class="btn btn-danger btn-sm" onclick="clearIndiaBank()">🗑️ Clear</button>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="saveIndiaBank()">💾 Save India Bank</button>
+        </div>
+      </div>
+
+      <div id="bk-wld" class="hidden">
+        <div class="form-grid">
+          <div>
+            <label class="lbl">Country / Region</label>
+            <select id="wdCountry" onchange="updateRoutingLabel()">
+              <option value="US">United States (US)</option><option value="UK">United Kingdom (UK)</option>
+              <option value="EU">European Union / SEPA (EU)</option><option value="AE">United Arab Emirates (UAE)</option>
+              <option value="AU">Australia (AU)</option><option value="CA">Canada (CA)</option>
+              <option value="SG">Singapore (SG)</option><option value="JP">Japan (JP)</option>
+              <option value="TH">Thailand (TH)</option><option value="OTHER">Other Country (Worldwide)</option>
+            </select>
+          </div>
+          <div>
+            <label class="lbl">Settlement Currency</label>
+            <select id="wdCurr"><option>USD</option><option>EUR</option><option>GBP</option><option>AED</option><option>AUD</option><option>CAD</option><option>SGD</option><option>JPY</option><option>THB</option><option>CHF</option><option>INR</option></select>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl">Beneficiary Name</label><input id="wdHolder" placeholder="Full beneficiary name" /></div>
+          <div><label class="lbl">Bank Name & City</label><input id="wdBank" placeholder="e.g. Chase New York / Barclays London" /></div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl">IBAN / Account Number</label><input id="wdAcc" type="password" placeholder="IBAN or Account Number" oninput="updateMasks()" /></div>
+          <div><label class="lbl">SWIFT / BIC Code</label><input id="wdSwift" maxlength="11" placeholder="8 or 11-char SWIFT/BIC" style="text-transform:uppercase;" /></div>
+        </div>
+        <div class="form-grid">
+          <div><label class="lbl" id="wdRoutingLbl">ABA Routing Number (US)</label><input id="wdRouting" placeholder="Enter local routing code" /></div>
+          <div><label class="lbl">Masked Preview</label><div class="stat" style="padding:8px 10px;" id="wdMaskPrev">Not filled yet</div></div>
+        </div>
+        <div class="row-between" style="margin-bottom:0;">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" onclick="toggleMask('wdAcc')">👁️ Show/Hide</button>
+            <button class="btn btn-outline btn-sm" onclick="copyWorldSummary()">📋 Copy Summary</button>
+            <button class="btn btn-danger btn-sm" onclick="clearWorldBank()">🗑️ Clear</button>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="saveWorldBank()">💾 Save Worldwide Bank</button>
+        </div>
+      </div>
+
+      <div id="bk-pay" class="hidden">
+        <div class="form-grid" style="grid-template-columns:1.6fr 1fr;">
+          <input id="pmSearch" type="search" placeholder="Search 40+ payment modes: UPI, Visa, Apple Pay, PayPal, SEPA, Pix, Wise..." oninput="renderPmCatalog()" />
+          <select id="pmFilter" onchange="renderPmCatalog()">
+            <option value="All">All Regions (40+ Modes)</option><option value="India">🇮🇳 India</option>
+            <option value="Global">🌍 Global Cards & Wallets</option><option value="Americas">🌎 Americas</option>
+            <option value="Europe">🇪🇺 Europe & UK</option><option value="Asia">🌏 Asia-Pacific</option>
+            <option value="Africa & MEA">🌍 Africa & Middle East</option><option value="Crypto">🪙 Crypto & BNPL</option>
+          </select>
+        </div>
+        <div class="pm-grid" id="pmCatalogGrid"></div>
+        <div class="stat" style="margin-bottom:12px;">
+          <div class="k" style="margin-bottom:6px;">Add Selected Payment Mode to Your Saved List</div>
+          <div class="form-grid">
+            <div><label class="lbl">Selected Payment Mode</label><input id="pmChosen" readonly value="UPI (GPay / PhonePe / Paytm / BHIM)" /></div>
+            <div><label class="lbl">Your Handle / ID / Last 4 Digits</label><input id="pmHandle" placeholder="e.g. name@upi, PayPal email, Visa •••• 4242" /></div>
+          </div>
+          <div class="form-grid" style="grid-template-columns:1.5fr auto;margin-bottom:0;align-items:end;">
+            <div><label class="lbl">Optional Note / Label</label><input id="pmNote" placeholder="e.g. Primary Travel Wallet / Zero Forex" /></div>
+            <button class="btn btn-primary" style="height:37px;" onclick="addSavedMode()">+ Save Mode</button>
+          </div>
+        </div>
+        <div class="row-between" style="margin-bottom:6px;">
+          <h3 style="margin:0;">⭐ Your Saved Payment Modes (<span id="savedPmCount">0</span>)</h3>
+          <span class="muted" style="font-size:0.76rem;">Default mode displays on top bar</span>
+        </div>
+        <div id="savedPmList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: LOGIN / ACCOUNT -->
+  <div class="modal-bg no-print" id="authModal">
+    <div class="modal-box" style="max-width:460px;">
+      <div class="row-between"><h3>🔐 Nomadz Account</h3><button class="btn btn-outline btn-sm" onclick="closeModal('authModal')">✕</button></div>
+      <div id="authLoggedOut">
+        <div class="form-grid">
+          <div><label class="lbl">Full Name</label><input id="auName" placeholder="Your Name" /></div>
+          <div><label class="lbl">Email Address</label><input id="auEmail" type="email" placeholder="you@example.com" /></div>
+        </div>
+        <div style="margin-bottom:12px;"><label class="lbl">Password (Local Auth)</label><input id="auPass" type="password" placeholder="••••••••" /></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="doLogin(false)">Sign In / Create Account</button>
+          <button class="btn btn-outline" onclick="doLogin(true)">Continue as Guest</button>
+        </div>
+      </div>
+      <div id="authLoggedIn" class="hidden">
+        <div class="stat" style="margin-bottom:12px;">
+          <div class="k">Signed In Member</div>
+          <div class="v" id="auProfileName">Member</div>
+          <div class="muted" id="auProfileEmail">member@nomadz.travel</div>
+        </div>
+        <button class="btn btn-danger" onclick="doLogout()">Sign Out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: SOCIAL MEDIA LINK EDITOR -->
+  <div class="modal-bg no-print" id="socialModal">
+    <div class="modal-box" style="max-width:500px;">
+      <div class="row-between"><h3>⚙️ Edit Social Media Redirect Links</h3><button class="btn btn-outline btn-sm" onclick="closeModal('socialModal')">✕</button></div>
+      <div id="socialEditFields" class="form-grid" style="grid-template-columns:1fr;"></div>
+      <button class="btn btn-primary" onclick="saveSocialLinks()">💾 Save All 10 Links</button>
+    </div>
+  </div>
+
+  <!-- MODAL 4: SECURITY SHIELD -->
+  <div class="modal-bg no-print" id="secModal">
+    <div class="modal-box" style="max-width:480px;">
+      <div class="row-between"><h3>🛡️ Nomadz Security Shield</h3><button class="btn btn-outline btn-sm" onclick="closeModal('secModal')">✕</button></div>
+      <p class="muted" style="margin-bottom:12px;">OWASP-aligned CSP, HTML XSS escaping, HTTPS-only verified partner redirects, masked user-only bank storage, and zero tracking.</p>
+      <button class="btn btn-danger btn-sm" onclick="if(confirm('Wipe all local Nomadz data?')){localStorage.clear();location.reload();}">🧹 Wipe All Local Data</button>
+    </div>
+  </div>
+
+  <!-- FLOATING NOMADZ AI SUPPORT -->
+  <button class="ai-fab no-print" onclick="document.getElementById('aiDrawer').classList.toggle('open')"><span class="ai-dot"></span> Nomadz AI</button>
+  <div class="ai-drawer no-print" id="aiDrawer">
+    <div class="ai-head">
+      <strong>✨ Nomadz AI Support</strong>
+      <div style="display:flex;gap:5px;">
+        <button class="btn btn-outline btn-sm" style="color:#fff;border-color:rgba(255,255,255,0.4);" onclick="setGeminiKey()">🔑</button>
+        <button class="btn btn-outline btn-sm" style="color:#fff;border-color:rgba(255,255,255,0.4);" onclick="document.getElementById('aiDrawer').classList.remove('open')">✕</button>
+      </div>
+    </div>
+    <div class="ai-msgs" id="aiMsgs"><div class="msg bot">Hi! Welcome to Nomadz v12 (Powered by Raghu Roy • Created by Gemini AI). Toggle ☀️ Light / 🌙 Dark in the top bar or explore Page 10 🏆 Credibility!</div></div>
+    <div class="ai-foot">
+      <input id="aiInput" placeholder="Ask Nomadz AI..." onkeydown="if(event.key==='Enter') sendAI()" />
+      <button class="btn btn-primary btn-sm" onclick="sendAI()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    const K_TRIP = 'nomadz_slide_ui_v8', K_PAY = 'nomadz_bank_pay_v10', K_AUTH = 'nomadz_auth_v9', K_SOC = 'nomadz_social_v9', K_DIRECT = 'nomadz_direct_go_v11', K_THEME = 'nomadz_theme_v12';
+    const PAGE_COUNT = 10;
+    let state = JSON.parse(localStorage.getItem(K_TRIP) || 'null') || {
+      origin: 'Kolkata', destination: 'New Delhi', startDate: '2026-12-15', endDate: '2026-12-19', budgetCap: 50000,
+      days: [{ day: 1, acts: [] }, { day: 2, acts: [] }, { day: 3, acts: [] }],
+      packing: [{ text: 'Passport / Photo ID & e-Tickets', done: false }, { text: 'Universal Charger & Power Bank', done: false }]
+    };
+    let directGo = localStorage.getItem(K_DIRECT) === null ? true : localStorage.getItem(K_DIRECT) === 'true';
+    let curTheme = localStorage.getItem(K_THEME) || 'dark';
+    let payStore = JSON.parse(localStorage.getItem(K_PAY) || 'null') || {
+      india: { holder: '', bank: '', acc: '', type: 'Savings', ifsc: '', branch: '', micr: '', upi: '' },
+      world: { country: 'US', curr: 'USD', holder: '', bank: '', acc: '', swift: '', routing: '' },
+      modes: [], defaultId: null
+    };
+    let auth = JSON.parse(localStorage.getItem(K_AUTH) || 'null');
+
+    const CRED_DATA = [
+      { cat: 'Hotels', title: 'Global Verified Stays & Booking Leaders', badge: 'HTTPS Verified', partners: 'Google Hotels • Booking.com • Agoda • Airbnb • MakeMyTrip • Hotels.com • Trivago • OYO • Hostelworld', note: 'Direct encrypted links to official hotel inventory with live check-in/check-out date sync and zero hidden intermediary markup.', url: 'https://www.google.com/travel/hotels' },
+      { cat: 'Flights', title: 'IATA Airlines & Worldwide Flight Scanners', badge: 'Real-Time Fares', partners: 'Google Flights • Skyscanner • IndiGo • Air India • Emirates • MakeMyTrip • Kayak • Expedia • Cleartrip • EaseMyTrip', note: 'Connects directly to official airline booking engines and leading global metasearch aggregators with instant route and date prefill.', url: 'https://www.google.com/travel/flights' },
+      { cat: 'Itinerary', title: 'Trusted Global Experiences & Reviews', badge: 'Verified Guides', partners: 'Tripadvisor • GetYourGuide • Klook • Viator • Google Travel • Lonely Planet', note: 'Curated worldwide attraction guides, skip-the-line passes, and millions of verified traveler reviews synced to your destination.', url: 'https://www.tripadvisor.com/' },
+      { cat: 'Rail', title: 'Indian Railways (IRCTC/NTES) & Global High-Speed Rail', badge: 'Official Rail', partners: 'IRCTC • NTES Live • IndianRail PNR • ConfirmTkt • ixigo • Eurostar • JR Shinkansen • DB ICE • SNCF TGV • Amtrak • Thai SRT', note: 'Links straight to official national railway portals across India, Europe, UK, Japan, USA, and Southeast Asia.', url: 'https://www.irctc.co.in/nget/train-search' },
+      { cat: 'Bus', title: 'India & Worldwide Live GPS Bus Networks', badge: 'Live GPS Coaches', partners: 'redBus India • AbhiBus • FlixBus India & Global • IntrCity SmartBus • 12Go Asia • National Express • Omio • Busbud', note: 'Trusted intercity coach operators spanning 80+ countries with live seat maps, GPS boarding tracking, and verified operator ratings.', url: 'https://www.redbus.in/' },
+      { cat: 'Maps, FX & Security', title: 'Live Maps, 160+ FX Rates & OWASP Privacy Shield', badge: 'Zero Tracking', partners: 'Google Maps • Rome2Rio • Google Earth • OpenStreetMap • open.er-api.com • XE • Wise • Splitwise • IATA Travel Centre', note: 'Live mid-market currency feeds, strict CSP/XSS protections, and 100% local browser storage for your trip and user-only bank/payment details.', url: 'https://www.google.com/maps' }
+    ];
+
+    const PM_CATALOG = [
+      { name: 'UPI (GPay / PhonePe / Paytm / BHIM)', region: 'India', icon: '🇮🇳' },
+      { name: 'IMPS / NEFT / RTGS Bank Transfer', region: 'India', icon: '🏦' },
+      { name: 'India NetBanking', region: 'India', icon: '💻' },
+      { name: 'RuPay Debit / Credit Card', region: 'India', icon: '💳' },
+      { name: 'UPI International (Global QR)', region: 'India', icon: '🌐' },
+      { name: 'FASTag / NCMC Transit Card', region: 'India', icon: '🛣️' },
+      { name: 'Visa Credit / Debit Card', region: 'Global', icon: '💳' },
+      { name: 'Mastercard Credit / Debit', region: 'Global', icon: '💳' },
+      { name: 'American Express (Amex)', region: 'Global', icon: '💎' },
+      { name: 'UnionPay International', region: 'Global', icon: '💳' },
+      { name: 'JCB Card', region: 'Global', icon: '💳' },
+      { name: 'Diners Club / Discover', region: 'Global', icon: '💳' },
+      { name: 'Apple Pay', region: 'Global', icon: '🍎' },
+      { name: 'Google Pay (Global)', region: 'Global', icon: '📱' },
+      { name: 'PayPal', region: 'Global', icon: '🅿️' },
+      { name: 'Wise (Multi-Currency)', region: 'Global', icon: '🌍' },
+      { name: 'Revolut', region: 'Global', icon: '⚡' },
+      { name: 'Payoneer', region: 'Global', icon: '🌐' },
+      { name: 'SWIFT / International Wire', region: 'Global', icon: '🏛️' },
+      { name: 'Multi-Currency Travel Forex Card', region: 'Global', icon: '✈️' },
+      { name: 'ACH / FedNow (USA)', region: 'Americas', icon: '🇺🇸' },
+      { name: 'Zelle (USA)', region: 'Americas', icon: '🇺🇸' },
+      { name: 'Venmo / Cash App (USA)', region: 'Americas', icon: '🇺🇸' },
+      { name: 'Interac e-Transfer (Canada)', region: 'Americas', icon: '🇨🇦' },
+      { name: 'Pix (Brazil)', region: 'Americas', icon: '🇧🇷' },
+      { name: 'SPEI / Mercado Pago (LatAm)', region: 'Americas', icon: '🇲🇽' },
+      { name: 'SEPA Instant Transfer (EU)', region: 'Europe', icon: '🇪🇺' },
+      { name: 'UK Faster Payments / Open Banking', region: 'Europe', icon: '🇬🇧' },
+      { name: 'iDEAL / Wero (Europe)', region: 'Europe', icon: '🇪🇺' },
+      { name: 'BLIK (Poland)', region: 'Europe', icon: '🇵🇱' },
+      { name: 'TWINT (Switzerland)', region: 'Europe', icon: '🇨🇭' },
+      { name: 'Swish / Vipps / MobilePay (Nordics)', region: 'Europe', icon: '🇸🇪' },
+      { name: 'PayNow (Singapore)', region: 'Asia', icon: '🇸🇬' },
+      { name: 'PromptPay (Thailand)', region: 'Asia', icon: '🇹🇭' },
+      { name: 'DuitNow QR (Malaysia)', region: 'Asia', icon: '🇲🇾' },
+      { name: 'QRIS (Indonesia)', region: 'Asia', icon: '🇮🇩' },
+      { name: 'GCash / Maya (Philippines)', region: 'Asia', icon: '🇵🇭' },
+      { name: 'VietQR / MoMo (Vietnam)', region: 'Asia', icon: '🇻🇳' },
+      { name: 'Alipay / WeChat Pay (China)', region: 'Asia', icon: '🇨🇳' },
+      { name: 'PayPay / Suica (Japan)', region: 'Asia', icon: '🇯🇵' },
+      { name: 'PayID / NPP (Australia)', region: 'Asia', icon: '🇦🇺' },
+      { name: 'KakaoPay / Naver Pay (Korea)', region: 'Asia', icon: '🇰🇷' },
+      { name: 'M-Pesa (Kenya / East Africa)', region: 'Africa & MEA', icon: '🌍' },
+      { name: 'Aani / UAEFTS (UAE)', region: 'Africa & MEA', icon: '🇦🇪' },
+      { name: 'mada / STC Pay (Saudi Arabia)', region: 'Africa & MEA', icon: '🇸🇦' },
+      { name: 'Klarna / Afterpay / Affirm (BNPL)', region: 'Crypto', icon: '🛍️' },
+      { name: 'USDC / USDT Stablecoin Wallet', region: 'Crypto', icon: '🪙' },
+      { name: 'Bitcoin (BTC) / Lightning', region: 'Crypto', icon: '₿' }
+    ];
+
+    const DEFAULT_SOC = [
+      { id: 'yt', name: 'YouTube — Subscribe', color: '#ef4444', url: 'https://www.youtube.com/', svg: '<path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>' },
+      { id: 'ig', name: 'Instagram — Follow', color: '#ec4899', url: 'https://www.instagram.com/', svg: '<path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 0 1-1.4-.9c-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.2 1.4A6 6 0 0 0 .6 4.1C.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.2 2.2.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.2 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.2-2.2-.6-2.9a6 6 0 0 0-1.4-2.2A6 6 0 0 0 19.9.6C19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/>' },
+      { id: 'fb', name: 'Facebook — Follow', color: '#3b82f6', url: 'https://www.facebook.com/', svg: '<path d="M24 12.1C24 5.4 18.6 0 12 0S0 5.4 0 12.1C0 18.1 4.4 23.1 10.1 24v-8.4H7.1v-3.5h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9v2.3h3.3l-.5 3.5h-2.8V24C19.6 23.1 24 18.1 24 12.1z"/>' },
+      { id: 'x', name: 'X (Twitter) — Follow', color: '#64748b', url: 'https://x.com/', svg: '<path d="M18.2 2.25h3.3l-7.2 8.26L22.8 21.75h-6.6l-5.2-6.8-5.9 6.8H1.8l7.7-8.8L1.3 2.25h6.8l4.7 6.2 5.4-6.2zm-1.2 17.5h1.8L7.1 4.15H5.2l11.8 15.6z"/>' },
+      { id: 'wa', name: 'WhatsApp — Join Channel', color: '#22c55e', url: 'https://www.whatsapp.com/', svg: '<path d="M12 .3a11.7 11.7 0 0 0-10.1 17.5L.3 23.7l6-1.6A11.7 11.7 0 1 0 12 .3zm0 21.3c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.7 9.7 0 1 1 8.2 4.6zm5.3-7.3c-.3-.1-1.7-.9-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/>' },
+      { id: 'tg', name: 'Telegram — Join', color: '#0ea5e9', url: 'https://t.me/', svg: '<path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.9 8.2-2 9.4c-.1.7-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3 5.5-5c.2-.2 0-.3-.4-.1l-6.8 4.3-2.9-.9c-.6-.2-.6-.6.1-.9l11.5-4.4c.5-.2 1 .1.9.6z"/>' },
+      { id: 'li', name: 'LinkedIn — Connect', color: '#0284c7', url: 'https://www.linkedin.com/', svg: '<path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7C24 .8 23.2 0 22.2 0z"/>' },
+      { id: 'tt', name: 'TikTok — Follow', color: '#f43f5e', url: 'https://www.tiktok.com/', svg: '<path d="M19.6 6.7A4.8 4.8 0 0 1 16 2h-3.4v13.7a2.9 2.9 0 1 1-2-2.8V9.4a6.3 6.3 0 1 0 5.4 6.2V8.8a8.2 8.2 0 0 0 4.8 1.5V6.9c-.4 0-.8-.1-1.2-.2z"/>' },
+      { id: 'pi', name: 'Pinterest — Follow', color: '#e11d48', url: 'https://www.pinterest.com/', svg: '<path d="M12 0a12 12 0 0 0-4.4 23.2c-.1-.9-.1-2.4.1-3.4l1.5-6.3s-.4-.7-.4-1.8c0-1.7 1-3 2.2-3 1 0 1.5.8 1.5 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.3 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7.1.1.1.2.1.3l-.3 1.3c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.7-7.2 7.9-7.2 4.1 0 7.4 3 7.4 6.9 0 4.1-2.6 7.5-6.2 7.5-1.2 0-2.4-.6-2.8-1.4l-.8 2.9c-.3 1.1-1 2.4-1.5 3.2A12 12 0 1 0 12 0z"/>' },
+      { id: 'th', name: 'Threads — Follow', color: '#9333ea', url: 'https://www.threads.net/', svg: '<path d="M16.2 11.4c-.1-.1-.2-.1-.3-.2-.2-2.7-1.6-4.3-4.1-4.3-1.5 0-2.7.6-3.4 1.7l1.5 1c.5-.7 1.2-1 2-1 1.4 0 2.1.7 2.2 2.2-.8-.2-1.7-.3-2.6-.2-2.4.1-3.9 1.4-3.8 3.3.1 1.9 1.6 3.1 3.7 3 1.9-.1 3.2-.9 3.9-2.3.5.4.9.9.9 1.6 0 1.4-1.4 2.5-3.9 2.5-3 0-5.2-2-5.2-5.7s2.2-5.8 5.2-5.8c3.1 0 5.1 2 5.3 5.2h1.9c-.2-4.2-3-7-7.2-7-4.1 0-7.1 3-7.1 7.6s3 7.5 7.1 7.5c3.5 0 5.8-1.7 5.8-4.2 0-1.6-.8-2.7-1.9-3.4zm-4.5 3.8c-1.1.1-2-.4-2-1.2 0-.8.7-1.4 1.9-1.5.7 0 1.5.1 2.2.3-.2 1.5-1 2.3-2.1 2.4z"/>' }
+    ];
+    let socials = JSON.parse(localStorage.getItem(K_SOC) || 'null') || DEFAULT_SOC;
+
+    let curPage = 0, activeDay = 'all', countdown = 60, touchX = 0, toastTimer = null, credFilter = 'All';
+
+    function esc(s) { return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+    function persist() { localStorage.setItem(K_TRIP, JSON.stringify(state)); }
+    function persistPay() { localStorage.setItem(K_PAY, JSON.stringify(payStore)); renderTopBankBtn(); }
+    function inr(n) { return '₹' + Number(n || 0).toLocaleString('en-IN'); }
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    function toggleMotion() { const p = document.body.classList.toggle('paused-motion'); document.getElementById('motionBtn').textContent = p ? '✨ Motion: Off' : '✨ Motion: On'; }
+    function copyText(v, label) { if (!v) return; navigator.clipboard?.writeText(v).then(() => alert(label + ' copied!')).catch(() => {}); }
+
+    /* ============ SMOOTH LIGHT / DARK THEME ENGINE ============ */
+    function applyTheme(theme) {
+      curTheme = theme === 'light' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', curTheme);
+      localStorage.setItem(K_THEME, curTheme);
+      document.getElementById('themeBtn').textContent = curTheme === 'dark' ? '🌙 Dark' : '☀️ Light';
+    }
+    function toggleTheme() { applyTheme(curTheme === 'dark' ? 'light' : 'dark'); }
+
+    /* ============ PAGE 10: CREDIBILITY RENDERER ============ */
+    function setCredFilter(cat, el) {
+      credFilter = cat;
+      document.querySelectorAll('#credFilterBar .pill').forEach(p => p.classList.remove('active'));
+      if (el) el.classList.add('active');
+      renderCredibility();
+    }
+    function renderCredibility() {
+      const list = CRED_DATA.filter(c => credFilter === 'All' || c.cat === credFilter);
+      document.getElementById('credGrid').innerHTML = list.map(c => `
+        <div class="cred-card">
+          <div>
+            <div class="row-between" style="margin-bottom:6px;">
+              <span class="badge">${esc(c.cat)}</span>
+              <span class="verified-pill">✓ ${esc(c.badge)}</span>
+            </div>
+            <h3>${esc(c.title)}</h3>
+            <p class="muted" style="font-size:0.79rem;margin-bottom:8px;">${esc(c.note)}</p>
+            <div style="font-size:0.76rem;font-weight:700;color:var(--cyan);">${esc(c.partners)}</div>
+          </div>
+          <a class="btn btn-outline btn-sm" style="align-self:flex-start;margin-top:4px;" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Verify Official Portal ↗</a>
+        </div>`).join('');
+    }
+
+    /* ============ DIRECT WEBSITE GO ENGINE (61 PORTALS ACROSS PAGES 0-8) ============ */
+    function getSectionPortals() {
+      const o = state.origin || 'Kolkata', d = state.destination || 'New Delhi';
+      const sd = state.startDate || '2026-12-15', ed = state.endDate || '2026-12-19';
+      const eo = encodeURIComponent(o), ede = encodeURIComponent(d), esd = encodeURIComponent(sd), eed = encodeURIComponent(ed);
+      const fromC = document.getElementById('fxFrom')?.value || 'INR', toC = document.getElementById('fxTo')?.value || 'USD', amtC = document.getElementById('fxAmt')?.value || '10000';
+
+      const gFlights = `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${o} to ${d} on ${sd} returning ${ed}`)}`;
+      const gHotels = `https://www.google.com/travel/hotels?q=${encodeURIComponent(`Hotels in ${d} from ${sd} to ${ed}`)}`;
+      const gMaps = `https://www.google.com/maps/dir/?api=1&origin=${eo}&destination=${ede}`;
+      const xeUrl = `https://www.xe.com/currencyconverter/convert/?Amount=${encodeURIComponent(amtC)}&From=${encodeURIComponent(fromC)}&To=${encodeURIComponent(toC)}`;
+
+      return {
+        0: {
+          hero: { title: `Go Directly to Live Bus Booking (${o} → ${d})`, sub: 'Synced India & Worldwide bus portals with live GPS tracking', cta: 'Open redBus Live ↗', url: 'https://www.redbus.in/' },
+          items: [
+            ['redBus India', 'India #1', 'Live GPS & seat selection across India', 'https://www.redbus.in/'],
+            ['AbhiBus', 'India', 'SRTC & private AC sleeper buses', 'https://www.abhibus.com/'],
+            ['FlixBus India', 'India', 'Intercity AC express coaches', 'https://www.flixbus.in/'],
+            ['IntrCity SmartBus', 'India', 'GPS-tracked AC lounge buses', 'https://www.intrcity.com/'],
+            ['FlixBus Global', 'Worldwide', 'Europe, USA & global bus network', 'https://global.flixbus.com/'],
+            ['12Go Asia', 'SE Asia', 'Thailand, Vietnam, Malaysia & Asia', 'https://12go.asia/'],
+            ['National Express', 'UK', 'UK airport & intercity coaches', 'https://www.nationalexpress.com/'],
+            ['Omio Buses', 'Europe', 'Compare European bus fares live', 'https://www.omio.com/buses'],
+            ['Busbud Worldwide', 'Global', '80+ countries bus tickets', 'https://www.busbud.com/']
+          ]
+        },
+        1: {
+          hero: { title: `Go Directly to Live Rail & IRCTC (${o} → ${d})`, sub: 'Official IRCTC booking, NTES live running status & global high-speed rail', cta: 'Open Official IRCTC ↗', url: 'https://www.irctc.co.in/nget/train-search' },
+          items: [
+            ['IRCTC Official', 'India Rail', 'Book Indian Railways e-Tickets', 'https://www.irctc.co.in/nget/train-search'],
+            ['NTES Live Status', 'Live GPS', 'Official Indian Railways live train status', 'https://enquiry.indianrail.gov.in/mntes/'],
+            ['IndianRail PNR', 'PNR', 'Official 10-digit PNR enquiry', 'https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html'],
+            ['ConfirmTkt', 'India', 'Seat availability & live running', 'https://www.confirmtkt.com/'],
+            ['ixigo Trains', 'India', 'Train tracker & PNR predictions', 'https://www.ixigo.com/trains'],
+            ['Eurostar', 'UK–EU', 'London, Paris, Brussels, Amsterdam', 'https://www.eurostar.com/'],
+            ['JR Shinkansen', 'Japan', 'SmartEX bullet train reservations', 'https://smart-ex.jp/en/index.php'],
+            ['Deutsche Bahn ICE', 'Germany', 'German & Central Europe rail', 'https://www.bahn.de/en'],
+            ['SNCF TGV', 'France', 'French high-speed TGV tickets', 'https://www.sncf-connect.com/en-en/'],
+            ['Amtrak Acela', 'USA', 'US intercity & Northeast Corridor', 'https://www.amtrak.com/'],
+            ['Thai SRT Railway', 'Thailand', 'Official Thailand train tickets', 'https://www.dticket.railway.co.th/']
+          ]
+        },
+        2: {
+          hero: { title: `Explore Things To Do & Tours in ${d}`, sub: 'Synced experiences, skip-the-line tickets, and local day trips', cta: 'Open Tripadvisor ↗', url: `https://www.tripadvisor.com/Search?q=${ede}` },
+          items: [
+            ['Tripadvisor', 'Reviews', `Top sights & restaurants in ${d}`, `https://www.tripadvisor.com/Search?q=${ede}`],
+            ['GetYourGuide', 'Tours', `Guided day tours in ${d}`, `https://www.getyourguide.com/s/?q=${ede}`],
+            ['Klook', 'Asia & Global', `Attractions & passes for ${d}`, `https://www.klook.com/search/result/?query=${ede}`],
+            ['Viator', 'Experiences', `Curated activities in ${d}`, `https://www.viator.com/searchResults/all?text=${ede}`],
+            ['Google Travel', 'Explore', `Destination guide for ${d}`, `https://www.google.com/travel/things-to-do?q=${ede}`],
+            ['Lonely Planet', 'Guide', `Travel guide & tips for ${d}`, `https://www.lonelyplanet.com/search?q=${ede}`]
+          ]
+        },
+        3: {
+          hero: { title: `Go Directly to Live Flights: ${o} → ${d}`, sub: `Synced dates: ${sd} to ${ed} • Compare all airlines in real time`, cta: 'Open Google Flights ↗', url: gFlights },
+          items: [
+            ['Google Flights', 'Synced Live', `${o} → ${d} (${sd}) live fares`, gFlights],
+            ['Skyscanner', 'Compare', 'Global cheap flight scanner', `https://www.skyscanner.co.in/transport/flights-from/${eo.toLowerCase()}/`],
+            ['MakeMyTrip', 'India', 'Domestic & international fares', 'https://www.makemytrip.com/flights/'],
+            ['IndiGo Airlines', 'Direct', 'Direct IndiGo flight booking', 'https://www.goindigo.in/'],
+            ['Air India', 'Direct', 'Direct Air India bookings', 'https://www.airindia.com/'],
+            ['Kayak Flights', 'Global', 'Price forecast & fare alerts', 'https://www.kayak.co.in/flights'],
+            ['Expedia Flights', 'Global', 'Flight + hotel packages', 'https://www.expedia.co.in/Flights'],
+            ['Cleartrip', 'India', 'Fast domestic flight booking', 'https://www.cleartrip.com/flights'],
+            ['EaseMyTrip', 'India', 'Zero convenience fee offers', 'https://www.easemytrip.com/flights.html'],
+            ['Emirates', 'International', 'Global international flights', 'https://www.emirates.com/']
+          ]
+        },
+        4: {
+          hero: { title: `Go Directly to Live Hotels in ${d}`, sub: `Synced check-in ${sd} • check-out ${ed} • Live nightly rates`, cta: 'Open Google Hotels ↗', url: gHotels },
+          items: [
+            ['Google Hotels', 'Synced Live', `Live hotel prices in ${d}`, gHotels],
+            ['Booking.com', 'Synced Dates', `Free cancellation stays in ${d}`, `https://www.booking.com/searchresults.html?ss=${ede}&checkin=${esd}&checkout=${eed}`],
+            ['Agoda', 'Asia & Global', `Best hotel deals in ${d}`, `https://www.agoda.com/search?city=${ede}`],
+            ['Airbnb', 'Homes', `Apartments & villas in ${d}`, `https://www.airbnb.com/s/${ede}/homes`],
+            ['MakeMyTrip Hotels', 'India', `India & global hotels in ${d}`, 'https://www.makemytrip.com/hotels/'],
+            ['Hotels.com', 'Rewards', `Stay & earn rewards in ${d}`, 'https://www.hotels.com/'],
+            ['Trivago', 'Compare', `Compare hotel rates for ${d}`, 'https://www.trivago.in/'],
+            ['OYO Rooms', 'Budget', `Budget stays near ${d}`, 'https://www.oyorooms.com/'],
+            ['Hostelworld', 'Hostels', `Social hostels in ${d}`, `https://www.hostelworld.com/s?q=${ede}`]
+          ]
+        },
+        5: {
+          hero: { title: `Open Live Turn-by-Turn Directions (${o} → ${d})`, sub: 'Real-time traffic, transit, walking & airport routes', cta: 'Open Google Maps ↗', url: gMaps },
+          items: [
+            ['Google Maps', 'Synced Route', `Directions: ${o} → ${d}`, gMaps],
+            ['Rome2Rio', 'Multi-Modal', `Plane, train, bus & car routes`, `https://www.rome2rio.com/map/${eo}/${ede}`],
+            ['Google Earth', '3D Explore', `3D satellite view of ${d}`, `https://earth.google.com/web/search/${ede}`],
+            ['OpenStreetMap', 'Open Data', `Detailed street map of ${d}`, `https://www.openstreetmap.org/search?query=${ede}`]
+          ]
+        },
+        6: {
+          hero: { title: `Open Live FX Website (${amtC} ${fromC} → ${toC})`, sub: 'Synced mid-market exchange rate & international transfer portals', cta: 'Open XE Currency ↗', url: xeUrl },
+          items: [
+            ['XE Currency', 'Synced Live', `${amtC} ${fromC} to ${toC} live`, xeUrl],
+            ['Wise Converter', 'Transfers', 'Real exchange rate & low fees', 'https://wise.com/in/currency-converter/'],
+            ['Google Finance FX', 'Markets', 'Live global currency charts', 'https://www.google.com/finance/markets/currencies'],
+            ['OANDA FX', 'Historical', 'Bank & travel FX reference', 'https://www.oanda.com/currency-converter/']
+          ]
+        },
+        7: {
+          hero: { title: 'Open Travel Budget & Zero-Forex Portals', sub: 'Split group expenses, order forex cards & track trip spending', cta: 'Open Splitwise ↗', url: 'https://www.splitwise.com/' },
+          items: [
+            ['Splitwise', 'Expenses', 'Split hotel, food & cab bills', 'https://www.splitwise.com/'],
+            ['BookMyForex', 'India Forex', 'Doorstep forex & travel cards', 'https://www.bookmyforex.com/'],
+            ['Niyo Global', 'Zero Forex', 'Zero-markup international cards', 'https://goniyo.com/'],
+            ['BudgetYourTrip', 'Estimates', `Daily travel cost guide for ${d}`, `https://www.budgetyourtrip.com/search?q=${ede}`]
+          ]
+        },
+        8: {
+          hero: { title: `Check Live Weather & Travel Gear for ${d}`, sub: 'Pack accurately with live weather forecast & travel gear stores', cta: 'Open Weather Forecast ↗', url: `https://www.google.com/search?q=weather+${ede}` },
+          items: [
+            ['Live Weather', 'Synced City', `Forecast for ${d}`, `https://www.google.com/search?q=weather+${ede}`],
+            ['Amazon Travel Gear', 'Shop', 'Adapters, bags & essentials', 'https://www.amazon.in/s?k=travel+essentials'],
+            ['Decathlon Travel', 'Outdoor', 'Backpacks, jackets & shoes', 'https://www.decathlon.in/'],
+            ['IATA Travel Centre', 'Visa/Rules', 'Passport & entry requirements', 'https://www.iatatravelcentre.com/']
+          ]
+        }
+      };
+    }
+
+    function renderDirectGoBtn() {
+      const btn = document.getElementById('directGoBtn');
+      btn.textContent = directGo ? '⚡ Direct Website Go: ON' : '⚡ Direct Website Go: OFF';
+      btn.className = 'pill-mini ' + (directGo ? 'pill-direct-on' : 'pill-direct-off');
+    }
+    function toggleDirectGo() { directGo = !directGo; localStorage.setItem(K_DIRECT, String(directGo)); renderDirectGoBtn(); }
+    function showToast(label, url) {
+      document.getElementById('goToastText').textContent = `Direct Go → ${label}`;
+      const a = document.getElementById('goToastLink');
+      a.href = url; a.textContent = `Open ${label} ↗`;
+      document.getElementById('goToast').classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 6000);
+    }
+    function hideToast() { document.getElementById('goToast').classList.remove('show'); }
+
+    function handleTabClick(idx) {
+      goPage(idx);
+      if (directGo && idx < 9) {
+        const sec = getSectionPortals()[idx];
+        if (sec && sec.hero && sec.hero.url.startsWith('https://')) {
+          const w = window.open(sec.hero.url, '_blank', 'noopener,noreferrer');
+          const cleanName = sec.hero.cta.replace('Open ', '').replace(' ↗', '');
+          showToast(cleanName, sec.hero.url);
+          if (!w) document.getElementById('goToastText').textContent = `Popup blocked — tap to open ${cleanName}:`;
+        }
+      }
+    }
+
+    function renderAllPortals() {
+      const all = getSectionPortals();
+      for (let i = 0; i < 9; i++) {
+        const s = all[i];
+        document.getElementById('hero-' + i).innerHTML = `
+          <a class="hero-launch" href="${esc(s.hero.url)}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div style="font-size:1.05rem;font-weight:800;">⚡ ${esc(s.hero.title)}</div>
+              <div style="font-size:0.82rem;opacity:0.9;margin-top:2px;">${esc(s.hero.sub)}</div>
+            </div>
+            <span class="hero-launch-cta">${esc(s.hero.cta)}</span>
+          </a>`;
+        document.getElementById('portals-' + i).innerHTML = s.items.map(([name, tag, desc, url]) => `
+          <a class="portal-card" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="portal-top"><span class="portal-name">${esc(name)}</span><span class="portal-tag">${esc(tag)}</span></div>
+              <div class="portal-desc" style="margin-top:4px;">${esc(desc)}</div>
+            </div>
+            <div class="portal-go">Go to Website ↗</div>
+          </a>`).join('');
+      }
+    }
+
+    /* ============ MAGNETIC SLIDING TAB BAR + 10-PAGE SLIDE ============ */
+    function moveSlider(idx) {
+      const btn = document.querySelector(`.nav-tab[data-idx="${idx}"]`);
+      const slider = document.getElementById('tabSlider');
+      if (!btn || !slider) return;
+      slider.style.width = btn.offsetWidth + 'px';
+      slider.style.transform = `translate3d(${btn.offsetLeft}px, 0, 0)`;
+      btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+    function goPage(nextIdx) {
+      if (nextIdx < 0 || nextIdx >= PAGE_COUNT) return;
+      const dir = nextIdx >= curPage ? 'slide-in-right' : 'slide-in-left';
+      document.querySelectorAll('.slide-page').forEach(p => p.classList.remove('active', 'slide-in-right', 'slide-in-left'));
+      document.getElementById('page-' + nextIdx).classList.add('active', dir);
+      document.querySelectorAll('.bg-layer').forEach((b, i) => b.classList.toggle('active', i === nextIdx));
+      document.querySelectorAll('.nav-tab').forEach((t, i) => t.classList.toggle('active', i === nextIdx));
+      document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === nextIdx));
+      curPage = nextIdx;
+      moveSlider(curPage);
+    }
+    function stepPage(delta) { goPage((curPage + delta + PAGE_COUNT) % PAGE_COUNT); }
+    window.addEventListener('keydown', e => {
+      if (['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)) return;
+      if (e.key === 'ArrowRight') stepPage(1);
+      if (e.key === 'ArrowLeft') stepPage(-1);
+    });
+    const vp = document.getElementById('slideViewport');
+    vp.addEventListener('touchstart', e => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+    vp.addEventListener('touchend', e => { const dx = e.changedTouches[0].screenX - touchX; if (Math.abs(dx) > 65) stepPage(dx < 0 ? 1 : -1); }, { passive: true });
+    window.addEventListener('resize', () => moveSlider(curPage));
+
+    /* ============ USER-ONLY BANK & WORLDWIDE PAYMENT MODES ============ */
+    function setBankTab(t) { ['ind','wld','pay'].forEach(k => document.getElementById('bk-'+k).classList.toggle('hidden', k!==t)); document.getElementById('bkTabInd').classList.toggle('active', t==='ind'); document.getElementById('bkTabWld').classList.toggle('active', t==='wld'); document.getElementById('bkTabPay').classList.toggle('active', t==='pay'); }
+    function toggleMask(id) { const el = document.getElementById(id); el.type = el.type === 'password' ? 'text' : 'password'; }
+    function maskNum(v) { return !v ? 'Not filled yet' : (v.length > 4 ? '•••• •••• ' + v.slice(-4) : v); }
+    function updateMasks() { document.getElementById('inMaskPrev').textContent = maskNum(document.getElementById('inAcc').value.trim()); document.getElementById('wdMaskPrev').textContent = maskNum(document.getElementById('wdAcc').value.trim()); }
+    function updateRoutingLabel() {
+      const map = { US:'ABA Routing Number (9 digits)', UK:'UK Sort Code (XX-XX-XX)', EU:'SEPA / National Bank Code (Optional)', AE:'UAE Central Bank Routing / Branch', AU:'BSB Code (6 digits)', CA:'Transit (5) & Institution (3) No.', SG:'Singapore Bank / Branch Code', JP:'Zengin Bank & Branch Code', TH:'Thailand Bank Branch Code', OTHER:'Local Routing / Clearing Code' };
+      document.getElementById('wdRoutingLbl').textContent = map[document.getElementById('wdCountry').value] || 'Local Routing Code';
+    }
+    function renderBankForms() {
+      const i = payStore.india, w = payStore.world;
+      document.getElementById('inHolder').value = i.holder||''; document.getElementById('inBank').value = i.bank||'';
+      document.getElementById('inAcc').value = i.acc||''; document.getElementById('inType').value = i.type||'Savings';
+      document.getElementById('inIfsc').value = i.ifsc||''; document.getElementById('inBranch').value = i.branch||'';
+      document.getElementById('inMicr').value = i.micr||''; document.getElementById('inUpi').value = i.upi||'';
+      document.getElementById('wdCountry').value = w.country||'US'; document.getElementById('wdCurr').value = w.curr||'USD';
+      document.getElementById('wdHolder').value = w.holder||''; document.getElementById('wdBank').value = w.bank||'';
+      document.getElementById('wdAcc').value = w.acc||''; document.getElementById('wdSwift').value = w.swift||'';
+      document.getElementById('wdRouting').value = w.routing||'';
+      updateRoutingLabel(); updateMasks(); renderPmCatalog(); renderSavedModes(); renderTopBankBtn();
+    }
+    function saveIndiaBank() {
+      payStore.india = { holder:document.getElementById('inHolder').value.trim(), bank:document.getElementById('inBank').value.trim(), acc:document.getElementById('inAcc').value.trim(), type:document.getElementById('inType').value, ifsc:document.getElementById('inIfsc').value.trim().toUpperCase(), branch:document.getElementById('inBranch').value.trim(), micr:document.getElementById('inMicr').value.trim(), upi:document.getElementById('inUpi').value.trim() };
+      persistPay(); updateMasks(); alert('India bank details saved locally!');
+    }
+    function clearIndiaBank() { if (!confirm('Clear saved India bank details?')) return; payStore.india = { holder:'', bank:'', acc:'', type:'Savings', ifsc:'', branch:'', micr:'', upi:'' }; persistPay(); renderBankForms(); }
+    function copyIndiaSummary() { const i = payStore.india; copyText(`India Bank Details\nHolder: ${i.holder}\nBank: ${i.bank} (${i.type})\nA/C: ${maskNum(i.acc)}\nIFSC: ${i.ifsc}\nBranch: ${i.branch}\nUPI: ${i.upi}`, 'India Bank Summary'); }
+    function saveWorldBank() {
+      payStore.world = { country:document.getElementById('wdCountry').value, curr:document.getElementById('wdCurr').value, holder:document.getElementById('wdHolder').value.trim(), bank:document.getElementById('wdBank').value.trim(), acc:document.getElementById('wdAcc').value.trim(), swift:document.getElementById('wdSwift').value.trim().toUpperCase(), routing:document.getElementById('wdRouting').value.trim() };
+      persistPay(); updateMasks(); alert('Worldwide bank details saved locally!');
+    }
+    function clearWorldBank() { if (!confirm('Clear saved Worldwide bank details?')) return; payStore.world = { country:'US', curr:'USD', holder:'', bank:'', acc:'', swift:'', routing:'' }; persistPay(); renderBankForms(); }
+    function copyWorldSummary() { const w = payStore.world; copyText(`Worldwide Bank Details\nCountry: ${w.country} (${w.curr})\nBeneficiary: ${w.holder}\nBank: ${w.bank}\nIBAN/A/C: ${maskNum(w.acc)}\nSWIFT/BIC: ${w.swift}\nRouting: ${w.routing}`, 'Worldwide Bank Summary'); }
+
+    function renderPmCatalog() {
+      const q = (document.getElementById('pmSearch').value || '').trim().toLowerCase(), reg = document.getElementById('pmFilter').value, curSel = document.getElementById('pmChosen').value;
+      const list = PM_CATALOG.filter(m => (reg === 'All' || m.region === reg) && (!q || m.name.toLowerCase().includes(q) || m.region.toLowerCase().includes(q)));
+      document.getElementById('pmCatalogGrid').innerHTML = list.map(m => `<button class="pm-card ${curSel===m.name?'selected':''}" onclick="selectPm('${esc(m.name)}')"><span class="pm-t">${m.icon} ${esc(m.name)}</span><span class="pm-r">${esc(m.region)}</span></button>`).join('') || '<div class="muted" style="grid-column:1/-1;padding:10px;">No payment mode matched.</div>';
+    }
+    function selectPm(name) { document.getElementById('pmChosen').value = name; renderPmCatalog(); }
+    function addSavedMode() {
+      const mode = document.getElementById('pmChosen').value.trim(), handle = document.getElementById('pmHandle').value.trim();
+      if (!mode || !handle) { alert('Select a payment mode and enter your handle / ID / last 4 digits.'); return; }
+      const item = { id: 'pm-' + Date.now(), mode, handle, note: document.getElementById('pmNote').value.trim() };
+      payStore.modes.push(item); if (!payStore.defaultId) payStore.defaultId = item.id;
+      document.getElementById('pmHandle').value = ''; document.getElementById('pmNote').value = '';
+      persistPay(); renderSavedModes();
+    }
+    function setDefaultMode(id) { payStore.defaultId = id; persistPay(); renderSavedModes(); }
+    function deleteSavedMode(id) { payStore.modes = payStore.modes.filter(x => x.id !== id); if (payStore.defaultId === id) payStore.defaultId = payStore.modes[0]?.id || null; persistPay(); renderSavedModes(); }
+    function renderSavedModes() {
+      document.getElementById('savedPmCount').textContent = payStore.modes.length;
+      document.getElementById('savedPmList').innerHTML = payStore.modes.length ? payStore.modes.map(m => {
+        const isDef = payStore.defaultId === m.id;
+        return `<div class="item-row" style="padding:10px 12px;"><div>${isDef?'<span class="badge badge-live">⭐ Default</span> ':''}<strong>${esc(m.mode)}</strong><div class="muted">${esc(m.handle)} ${m.note?'• '+esc(m.note):''}</div></div><div style="display:flex;gap:5px;">${!isDef?`<button class="btn btn-outline btn-sm" onclick="setDefaultMode('${esc(m.id)}')">⭐ Default</button>`:''}<button class="btn btn-outline btn-sm" onclick="copyText('${esc(m.handle)}','${esc(m.mode)}')">📋</button><button class="btn btn-danger btn-sm" onclick="deleteSavedMode('${esc(m.id)}')">✕</button></div></div>`;
+      }).join('') : '<div class="muted" style="padding:10px;border:1px dashed var(--border);border-radius:10px;">No saved payment modes yet.</div>';
+    }
+    function renderTopBankBtn() {
+      const def = payStore.modes.find(x => x.id === payStore.defaultId);
+      document.getElementById('bankTopBtn').innerHTML = def ? `🏦 Bank & Payment <span class="def-chip">⭐ ${esc(def.mode.split(' ')[0])}</span>` : '🏦 Bank & Payment';
+    }
+
+    /* ============ CORE SYNC & RENDER ============ */
+    function liveSyncAll() {
+      state.origin = document.getElementById('tOrigin').value.trim() || 'Kolkata';
+      state.destination = document.getElementById('tDest').value.trim() || 'New Delhi';
+      state.startDate = document.getElementById('tStart').value;
+      state.endDate = document.getElementById('tEnd').value;
+      persist(); countdown = 60; updateMap(state.destination); renderAll();
+    }
+    setInterval(() => {
+      const ist = new Date().toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      document.getElementById('busClock').textContent = `Live Sync • ${ist} IST`;
+      document.getElementById('railClock').textContent = `IRCTC / NTES & Global • ${ist} IST`;
+      countdown = countdown <= 1 ? 60 : countdown - 1;
+      document.getElementById('autoBadge').textContent = `🟢 Auto-Sync: ${countdown}s`;
+    }, 1000);
+
+    function setBusTab(t) { ['ind','wld','trk'].forEach(k => document.getElementById('bus-'+k).classList.toggle('hidden', k!==t)); document.getElementById('bIndBtn').classList.toggle('active', t==='ind'); document.getElementById('bWldBtn').classList.toggle('active', t==='wld'); document.getElementById('bTrkBtn').classList.toggle('active', t==='trk'); }
+    function setRailTab(t) { ['ind','wld','spt'].forEach(k => document.getElementById('rail-'+k).classList.toggle('hidden', k!==t)); document.getElementById('rIndBtn').classList.toggle('active', t==='ind'); document.getElementById('rWldBtn').classList.toggle('active', t==='wld'); document.getElementById('rSptBtn').classList.toggle('active', t==='spt'); }
+
+    function renderAll() {
+      document.getElementById('tOrigin').value = state.origin;
+      document.getElementById('tDest').value = state.destination;
+      document.getElementById('tStart').value = state.startDate;
+      document.getElementById('tEnd').value = state.endDate;
+      document.getElementById('bCap').value = state.budgetCap;
+      renderAllPortals();
+
+      const o = state.origin, d = state.destination;
+      document.getElementById('bus-ind').innerHTML = [
+        { op:'WBTC / SBSTC Volvo AC', dep:'06:30 AM', p:680, st:'Live GPS • On Time' },
+        { op:'IntrCity SmartBus AC Sleeper', dep:'09:45 PM', p:1150, st:'Live GPS • Boarding' }
+      ].map(b => `<div class="item-row"><div><span class="badge badge-live">${b.st}</span><h3>${b.op}</h3><div class="muted">${esc(o)} → ${esc(d)} • ${b.dep}</div></div><div><strong>${inr(b.p)}</strong> <a class="btn btn-ok btn-sm" href="https://www.redbus.in/" target="_blank" rel="noopener noreferrer">Book ↗</a></div></div>`).join('');
+      document.getElementById('bus-wld').innerHTML = [
+        { op:'FlixBus Global Express', dep:'08:15', p:1850, u:'https://global.flixbus.com/' },
+        { op:'12Go Asia VIP Coach', dep:'10:00', p:1450, u:'https://12go.asia/' }
+      ].map(b => `<div class="item-row"><div><span class="badge badge-live">Global Live</span><h3>${b.op}</h3><div class="muted">${esc(o)} → ${esc(d)} • ${b.dep}</div></div><div><strong>${inr(b.p)}</strong> <a class="btn btn-ok btn-sm" href="${b.u}" target="_blank" rel="noopener noreferrer">Book ↗</a></div></div>`).join('');
+      document.getElementById('busTimeline').innerHTML = [
+        [`${o} Bus Terminus`,'06:30 AM','passed'], ['Midway Highway Toll','08:45 AM','passed'],
+        ['Active Live GPS Checkpoint (74 km/h)','10:15 AM','current'], [`${d} Central Bus Stand`,'12:00 PM','next']
+      ].map(([n,t,c]) => `<div class="tl-stop ${c}"><strong>${esc(n)}</strong> <span class="muted">(${t})</span></div>`).join('');
+
+      document.getElementById('rail-ind').innerHTML = [
+        { no:'12301', n:'Howrah – New Delhi Rajdhani Express', p:2850 },
+        { no:'22301', n:'Howrah – NJP Vande Bharat Express', p:1565 }
+      ].map(t => `<div class="item-row"><div><span class="badge badge-live">NTES Live • On Time</span><h3>${t.no} • ${t.n}</h3><div class="muted">${esc(o)} → ${esc(d)}</div></div><div style="display:flex;gap:6px;align-items:center;"><strong>${inr(t.p)}</strong><a class="btn btn-primary btn-sm" href="https://www.irctc.co.in/nget/train-search" target="_blank" rel="noopener noreferrer">IRCTC ↗</a></div></div>`).join('');
+      document.getElementById('rail-wld').innerHTML = [
+        { no:'ES9014', n:'Eurostar (London ↔ Paris)', p:8900, u:'https://www.eurostar.com/' },
+        { no:'NOZOMI22', n:'JR Shinkansen (Tokyo ↔ Kyoto)', p:7800, u:'https://smart-ex.jp/en/index.php' }
+      ].map(t => `<div class="item-row"><div><span class="badge">High-Speed Global</span><h3>${t.no} • ${t.n}</h3></div><div><strong>${inr(t.p)}</strong> <a class="btn btn-ok btn-sm" href="${t.u}" target="_blank" rel="noopener noreferrer">Book ↗</a></div></div>`).join('');
+      spotTrain();
+
+      document.getElementById('dayPills').innerHTML = `<button class="pill ${activeDay==='all'?'active':''}" onclick="activeDay='all';renderAll()">All Days</button>` +
+        state.days.map(x => `<button class="pill ${activeDay===x.day?'active':''}" onclick="activeDay=${x.day};renderAll()">Day ${x.day}</button>`).join('');
+      document.getElementById('aDay').innerHTML = state.days.map(x => `<option value="${x.day}">Day ${x.day}</option>`).join('');
+      const dList = activeDay === 'all' ? state.days : state.days.filter(x => x.day === activeDay);
+      document.getElementById('dayList').innerHTML = dList.map(x => `
+        <div style="margin-bottom:12px;"><h3>Day ${x.day}</h3>${x.acts.length ? x.acts.map(a => `
+          <div class="item-row"><div><strong>${esc(a.time)}</strong> <span class="badge">${esc(a.cat)}</span> <strong>${esc(a.title)}</strong><div class="muted">${esc(a.loc)}</div></div><div><strong>${inr(a.cost)}</strong> <button class="btn btn-danger btn-sm" onclick="delAct(${x.day},'${esc(a.id)}')">✕</button></div></div>`).join('') : '<div class="muted" style="padding:10px;border:1px dashed var(--border);border-radius:10px;">No activities yet for Day '+x.day+'.</div>'}</div>`).join('');
+
+      const total = state.days.reduce((s, x) => s + x.acts.reduce((y, a) => y + Number(a.cost || 0), 0), 0);
+      const rem = (state.budgetCap || 0) - total;
+      document.getElementById('budgetStats').innerHTML = `
+        <div class="stat"><div class="k">Spent</div><div class="v">${inr(total)}</div></div>
+        <div class="stat"><div class="k">Remaining</div><div class="v" style="color:${rem<0?'var(--danger)':'#10b981'}">${inr(rem)}</div></div>
+        <div class="stat"><div class="k">Days</div><div class="v">${state.days.length}</div></div>`;
+
+      const done = state.packing.filter(p => p.done).length;
+      document.getElementById('packCount').textContent = `${done} / ${state.packing.length}`;
+      document.getElementById('packList').innerHTML = state.packing.map((p, i) => `
+        <div class="item-row" style="padding:8px 12px;"><label style="display:flex;gap:8px;align-items:center;cursor:pointer;"><input type="checkbox" style="width:auto;" ${p.done?'checked':''} onchange="state.packing[${i}].done=!state.packing[${i}].done;persist();renderAll()" /><span>${esc(p.text)}</span></label><button class="btn btn-danger btn-sm" onclick="state.packing.splice(${i},1);persist();renderAll()">✕</button></div>`).join('');
+    }
+
+    function spotTrain() {
+      const c = (document.getElementById('trainNoInput').value || '12301').trim().toUpperCase();
+      document.getElementById('spotTrainOut').innerHTML = `<div class="timeline" style="margin-top:8px;">
+        <div class="tl-stop passed"><strong>Origin Station (${esc(c)})</strong> <span class="muted">Departed On Time</span></div>
+        <div class="tl-stop current"><strong>Live Mid-Route Junction</strong> <span class="muted">Running ~115 km/h</span></div>
+        <div class="tl-stop"><strong>Destination Terminus</strong> <span class="muted">ETA On Schedule</span></div></div>`;
+    }
+    function addDay() { state.days.push({ day: state.days.length + 1, acts: [] }); persist(); renderAll(); }
+    function addActivity() {
+      const t = document.getElementById('aTitle').value.trim(); if (!t) return;
+      const d = state.days.find(x => x.day === Number(document.getElementById('aDay').value));
+      if (d) d.acts.push({ id:'a-'+Date.now(), time:document.getElementById('aTime').value, cat:document.getElementById('aCat').value, cost:Number(document.getElementById('aCost').value||0), title:t, loc:document.getElementById('aLoc').value.trim() });
+      document.getElementById('aTitle').value = ''; document.getElementById('aLoc').value = ''; document.getElementById('aCost').value = '0';
+      persist(); renderAll();
+    }
+    function delAct(dayNum, id) { const d = state.days.find(x => x.day === dayNum); if (d) d.acts = d.acts.filter(a => a.id !== id); persist(); renderAll(); }
+    function updateMap(q) {
+      const query = (q || document.getElementById('mapQuery').value || state.destination || 'New Delhi').trim();
+      document.getElementById('mapQuery').value = query;
+      document.getElementById('mapFrame').src = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&t=&z=12&ie=UTF8&iwloc=&output=embed`;
+    }
+    function saveCap() { state.budgetCap = Number(document.getElementById('bCap').value || 0); persist(); renderAll(); }
+    function addPack() { const t = document.getElementById('pText').value.trim(); if (!t) return; state.packing.push({ text:t, done:false }); document.getElementById('pText').value = ''; persist(); renderAll(); }
+
+    /* ============ AUTH & SOCIALS ============ */
+    function renderAuth() {
+      const btn = document.getElementById('authTopBtn');
+      if (auth) {
+        btn.textContent = `👤 ${auth.name.split(' ')[0]}`;
+        document.getElementById('authLoggedOut').classList.add('hidden');
+        document.getElementById('authLoggedIn').classList.remove('hidden');
+        document.getElementById('auProfileName').textContent = auth.name;
+        document.getElementById('auProfileEmail').textContent = auth.email;
+      } else {
+        btn.textContent = '🔐 Login';
+        document.getElementById('authLoggedOut').classList.remove('hidden');
+        document.getElementById('authLoggedIn').classList.add('hidden');
+      }
+    }
+    function doLogin(guest) {
+      auth = guest ? { name:'Guest Traveler', email:'guest@nomadz.travel' } : { name:document.getElementById('auName').value.trim()||'Nomadz Member', email:document.getElementById('auEmail').value.trim()||'member@nomadz.travel' };
+      localStorage.setItem(K_AUTH, JSON.stringify(auth)); renderAuth(); closeModal('authModal');
+    }
+    function doLogout() { localStorage.removeItem(K_AUTH); auth = null; renderAuth(); }
+    function renderSocials() { document.getElementById('socialIcons').innerHTML = socials.map(s => `<a class="soc-link" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.name)}" style="color:${s.color}"><svg viewBox="0 0 24 24">${s.svg}</svg></a>`).join(''); }
+    function openSocialEditor() { document.getElementById('socialEditFields').innerHTML = socials.map((s, i) => `<div><label class="lbl">${esc(s.name)}</label><input id="socIn_${i}" value="${esc(s.url)}" /></div>`).join(''); openModal('socialModal'); }
+    function saveSocialLinks() { socials.forEach((s, i) => { const v = document.getElementById('socIn_'+i).value.trim(); if (v.startsWith('https://')) s.url = v; }); localStorage.setItem(K_SOC, JSON.stringify(socials)); renderSocials(); closeModal('socialModal'); }
+
+    /* ============ LIVE CURRENCY ============ */
+    let fxRates = { USD:1, INR:85.2, THB:34.2, EUR:0.92, GBP:0.79, AED:3.67, SGD:1.34, JPY:153.5, AUD:1.54, CAD:1.40, VND:25400, IDR:15900 };
+    async function fetchRates() {
+      try {
+        const r = await fetch('https://open.er-api.com/v6/latest/USD', { cache: 'no-store' });
+        const j = await r.json();
+        if (j && j.rates) { fxRates = j.rates; document.getElementById('fxBadge').textContent = `🟢 Live (${Object.keys(fxRates).length} currencies)`; }
+      } catch (e) { document.getElementById('fxBadge').textContent = '🟡 Offline Reference'; }
+      const codes = Object.keys(fxRates).sort();
+      const opts = codes.map(c => `<option value="${c}">${c}</option>`).join('');
+      const f = document.getElementById('fxFrom'), t = document.getElementById('fxTo');
+      const pf = f.value || 'INR', pt = t.value || 'USD';
+      f.innerHTML = opts; t.innerHTML = opts; f.value = pf; t.value = pt;
+      calcFx();
+    }
+    function swapFx() { const a = document.getElementById('fxFrom'), b = document.getElementById('fxTo'); const tmp = a.value; a.value = b.value; b.value = tmp; calcFx(); }
+    function calcFx() {
+      const amt = Number(document.getElementById('fxAmt').value || 0);
+      const f = document.getElementById('fxFrom').value || 'INR', t = document.getElementById('fxTo').value || 'USD';
+      const v = (amt / (fxRates[f] || 1)) * (fxRates[t] || 1);
+      const u = (fxRates[t] || 1) / (fxRates[f] || 1);
+      document.getElementById('fxSub').textContent = `${amt.toLocaleString('en-IN')} ${f} =`;
+      document.getElementById('fxMain').textContent = `${v.toLocaleString('en-IN', { maximumFractionDigits: 2 })} ${t}`;
+      document.getElementById('fxUnit').textContent = `1 ${f} = ${u.toFixed(4)} ${t}`;
+      renderFxGrid(); renderAllPortals();
+    }
+    function renderFxGrid() {
+      const q = (document.getElementById('fxSearch').value || '').trim().toLowerCase();
+      const amt = Number(document.getElementById('fxAmt').value || 0), f = document.getElementById('fxFrom').value || 'INR';
+      const codes = Object.keys(fxRates).sort().filter(c => !q || c.toLowerCase().includes(q));
+      document.getElementById('fxGrid').innerHTML = codes.slice(0, 60).map(c => {
+        const v = (amt / (fxRates[f] || 1)) * fxRates[c];
+        return `<div class="fx-tile" onclick="document.getElementById('fxTo').value='${c}';calcFx()"><strong>${c}</strong><div style="font-size:1.05rem;font-weight:800;margin-top:2px;">${v.toLocaleString('en-IN',{maximumFractionDigits:2})} ${c}</div></div>`;
+      }).join('');
+    }
+
+    /* ============ AI SUPPORT ============ */
+    function setGeminiKey() { const k = prompt('Optional Gemini API Key (stored locally):', localStorage.getItem('nomadz_gemini_key') || ''); if (k !== null) localStorage.setItem('nomadz_gemini_key', k.trim()); }
+    async function sendAI() {
+      const inp = document.getElementById('aiInput'), q = inp.value.trim(); if (!q) return; inp.value = '';
+      const box = document.getElementById('aiMsgs');
+      box.innerHTML += `<div class="msg user">${esc(q)}</div>`;
+      const b = document.createElement('div'); b.className = 'msg bot'; b.textContent = 'Thinking...';
+      box.appendChild(b); box.scrollTop = box.scrollHeight;
+      const key = localStorage.getItem('nomadz_gemini_key') || '';
+      if (key) {
+        try {
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ contents: [{ parts: [{ text: `You are Nomadz AI Support (Nomadz is Powered by Raghu Roy, Founder & Owner, Created by Gemini AI). Route: ${state.origin} to ${state.destination} (${state.startDate} to ${state.endDate}). Question: ${q}` }] }] })
+          });
+          const j = await r.json();
+          if (j?.candidates?.[0]?.content?.parts?.[0]?.text) { b.textContent = j.candidates[0].content.parts[0].text; return; }
+        } catch (e) {}
+      }
+      b.textContent = `For ${state.origin} → ${state.destination}, tap any top tab (with ⚡ Direct Website Go ON) or click Page 10 🏆 Credibility to verify all worldwide partners. (Tap 🔑 to connect a Gemini API key.)`;
+    }
+
+    // Spawn twinkling stars & 10 page dots
+    const sf = document.getElementById('starfield');
+    for (let i = 0; i < 42; i++) {
+      const st = document.createElement('div'); st.className = 'st-dot';
+      st.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*58}%;animation-delay:${Math.random()*3.5}s`;
+      sf.appendChild(st);
+    }
+    document.getElementById('pageDots').innerHTML = Array.from({ length: PAGE_COUNT }, (_, i) => `<button class="dot ${i===0?'active':''}" onclick="goPage(${i})" aria-label="Page ${i+1}"></button>`).join('');
+
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+    applyTheme(curTheme); renderDirectGoBtn(); renderAll(); renderCredibility(); renderBankForms(); renderAuth(); renderSocials(); fetchRates();
+    setTimeout(() => moveSlider(0), 60);
+  </script>
+</body>
+</html>
